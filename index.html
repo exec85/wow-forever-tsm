@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kostenloses TradeSkillMaster-Profil für WoW Forever mit Handwerksmaterialien, BoEs, weiteren Items und drei Verkaufsoperationen.">
+  <meta name="theme-color" content="#101619">
+  <title>WoW Forever · TSM-Profil</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#profil">Zum Profil</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#start"><span class="brand-mark" aria-hidden="true"></span> Forever <span class="brand-sub">TSM</span></a>
+      <nav class="section-nav" aria-label="Hauptnavigation">
+        <a href="#profil">Downloads</a>
+        <a href="#einrichtung">Einrichtung</a>
+        <a href="#unterstuetzen">Unterstützen</a>
+      </nav>
+      <nav class="language-switch" aria-label="Sprache">
+        <a href="./index.html" lang="de" hreflang="de" aria-label="Deutsch" aria-current="page">DE</a>
+        <a href="./en/index.html" lang="en" hreflang="en" aria-label="English">EN</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="start">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="shell hero-inner">
+        <p class="eyebrow">TradeSkillMaster für WoW Forever</p>
+        <h1 id="page-title">Dein TSM-Profil<br>für <em>WoW Forever.</em></h1>
+        <p class="hero-description">Handwerksmaterialien, Bind on Equip und weitere Items in fertigen Gruppen. Drei Verkaufsoperationen für deinen nächsten Post Scan.</p>
+        <div class="actions">
+          <a class="button primary" href="#profil">Profil herunterladen</a>
+          <a class="button hero-secondary" href="#einrichtung">Einrichtung ansehen</a>
+        </div>
+      </div>
+    </section>
+
+    <dl class="shell stats" aria-label="Profilumfang">
+      <div><dt>Verschiedene Item-IDs</dt><dd>20.747</dd></div>
+      <div><dt>Verkaufsoperationen</dt><dd>3</dd></div>
+      <div><dt>Datenstand</dt><dd><time datetime="2026-12-10">10. Dez. 2026</time></dd></div>
+    </dl>
+
+    <section id="profil" class="shell section" aria-labelledby="profile-title">
+      <h2 id="profile-title">Profil herunterladen</h2>
+      <div class="feature" id="vollimport">
+        <div>
+          <h3>Ein Import für ein frisches Profil</h3>
+          <p>Alle drei Gruppen und ihre zugewiesenen Verkaufsoperationen in einem String.</p>
+          <output class="copy-status" id="copy-status" role="status" data-success="Import-String kopiert." data-error="Bitte lade die TXT-Datei herunter und kopiere den Inhalt daraus."></output>
+        </div>
+        <div class="actions">
+          <a class="button primary" id="full-import" href="./downloads/00-WoW-Forever-TSM-Komplett.txt" download>Vollimport als TXT</a>
+          <button class="button secondary" id="copy-import" type="button" hidden>String kopieren</button>
+        </div>
+      </div>
+      <p class="bundle"><a class="text-link" href="./downloads/WoW-Forever-TSM-2026-12-10.zip" download>Alle Dateien als ZIP</a></p>
+      <div class="group-grid" aria-label="Gruppen als einzelne Textdateien">
+        <article class="card">
+          <p class="index-label">576 Item-IDs</p>
+          <h3>Crafting Materials</h3>
+          <p>Von Erzen und Kräutern bis zu Fleisch, Fisch und anderen Kochzutaten.</p>
+          <a class="button secondary" href="./downloads/01-Handwerksmaterialien.txt" download>Materialien als TXT</a>
+        </article>
+        <article class="card">
+          <p class="index-label">4.394 Item-IDs</p>
+          <h3>Bind on Equip</h3>
+          <p>Eine flache Gruppe mit Gegenständen, die sich beim Anlegen binden.</p>
+          <a class="button secondary" href="./downloads/02-Bind-on-Equip.txt" download>BoE-Gruppe als TXT</a>
+        </article>
+        <article class="card">
+          <p class="index-label">15.804 Item-IDs</p>
+          <h3>Other Items</h3>
+          <p>Weitere Items nach Kategorien, etwa Rezepte, Sammlungen und Raid-Ausrüstung.</p>
+          <a class="button secondary" href="./downloads/04-Uebrige-Gegenstaende.txt" download>Weitere Items als TXT</a>
+        </article>
+      </div>
+      <div class="inline-links">
+        <h3>Verkaufsoperationen einzeln</h3>
+        <a href="./downloads/03-TSM-Verkaufsoperationen.txt" download>Materialien und BoEs als TXT</a>
+        <a href="./downloads/05-TSM-Verkaufsoperation-Uebrige-Items.txt" download>Verkaufsoperation für weitere Items als TXT</a>
+      </div>
+    </section>
+
+    <div class="guide-background">
+      <section id="einrichtung" class="shell section guide" aria-labelledby="guide-title">
+        <div>
+          <p class="eyebrow">TSM&nbsp;4.15.12</p>
+          <h2 id="guide-title">Im Spiel einrichten</h2>
+          <p>Die Bezeichnungen entsprechen der englischen TSM-Oberfläche.</p>
+        </div>
+        <div>
+          <ol class="steps">
+            <li>TSM mit <code>/tsm</code> öffnen. Unter <strong>Settings → General → Profiles</strong> mit <strong>Create new profile</strong> ein frisches Profil anlegen.</li>
+            <li>Unter <strong>Groups</strong> auf <strong>Import group</strong> klicken und den vollständigen Vollimport-String in <strong>Import String</strong> einfügen.</li>
+            <li>Unter <strong>Import Summary</strong> die Option <strong>Include operations?</strong> aktiviert lassen und auf <strong>Import</strong> klicken. Im Gruppenbaum erscheint <strong>WoW Forever</strong> mit den drei eingerichteten Gruppen.</li>
+          </ol>
+          <details>
+            <summary>Einzelne Gruppen und Operationen einrichten</summary>
+            <ol>
+              <li>Die Gruppendateien in der Reihenfolge <strong>01, 02, 04</strong> importieren. Beim BoE-Import <strong>Move 27 already grouped items?</strong> deaktiviert lassen.</li>
+              <li>Die Operationsdateien <strong>03</strong> und <strong>05</strong> ebenfalls über <strong>Groups → Import group</strong> importieren. <strong>Include operations?</strong> dabei aktiviert lassen.</li>
+              <li>Jede Zielgruppe auswählen und unter <strong>Operations → Auctioning Operations</strong> die Option <strong>Override Parent Operations</strong> aktivieren. Wenn <strong>#Default</strong> gelistet ist, diese Operation aus der Gruppe entfernen. Über <strong>Add More Operations</strong> die passende Operation auswählen und mit <strong>Add Operation</strong> übernehmen.</li>
+            </ol>
+            <ul class="operation-map">
+              <li>Crafting Materials <strong>Forever Materials - Sell</strong></li>
+              <li>Bind on Equip <strong>Forever BoE - Sell</strong></li>
+              <li>Other Items <strong>Forever Other Items - Sell</strong></li>
+            </ul>
+          </details>
+          <p class="market-note">Die Preisformeln verwenden <code>DBMarket</code> oder <code>DBRegionMarketAvg</code>. Für den Post Scan braucht TSM für die jeweiligen Items mindestens einen dieser Preise.</p>
+          <p><a class="text-link" href="./downloads/TSM-Kurzanleitung.txt" download>Kurzanleitung herunterladen</a></p>
+        </div>
+      </section>
+    </div>
+
+    <section class="shell section update" aria-labelledby="update-title">
+      <div>
+        <p class="eyebrow"><time datetime="2026-12-10">10. Dezember 2026</time></p>
+        <h2 id="update-title">398 Ergänzungen</h2>
+        <p>Zwei BoEs, 396 weitere Items und keine neuen Handwerksmaterialien. Für ein bestehendes Profil kannst du diese Ergänzungen einzeln übernehmen. Im Vollimport sind sie bereits enthalten.</p>
+      </div>
+      <div class="actions">
+        <a class="button secondary" href="./downloads/Nur-Ergaenzungen-2026-12-10.txt" download>Ergänzungsimport als TXT</a>
+        <a class="text-link" href="./downloads/Aenderungen-2026-12-10.txt" download>Änderungsliste herunterladen</a>
+      </div>
+    </section>
+
+    <section id="unterstuetzen" class="support" aria-labelledby="support-title">
+      <div class="shell support-inner">
+        <div>
+          <h2 id="support-title">Das Projekt unterstützen</h2>
+          <p>Die Downloads sind kostenlos. Wenn dir das Profil Zeit spart, kannst du die Pflege freiwillig unterstützen.</p>
+        </div>
+        <a class="button primary" href="https://paypal.me/TT2711" target="_blank" rel="noopener noreferrer">Mit PayPal unterstützen</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <p>Unabhängiges Community-Profil für WoW Forever und TradeSkillMaster.</p>
+    <a href="https://support.tradeskillmaster.com/tsm-addon-groups">Offizielle Hilfe zu TSM-Gruppen</a>
+  </footer>
+</body>
+</html>
