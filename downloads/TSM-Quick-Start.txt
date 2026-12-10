@@ -9,6 +9,8 @@ WoW Forever TSM Profile | December 10, 2026
 
 The full import contains 20,747 unique item IDs. Crafting Materials takes priority
 for the 27 IDs included in both the standalone materials and Bind on Equip files.
+The BoE group has seven main categories organized by item type. If you already use the flat
+BoE group, see TSM-BoE-Guide-DE-EN.txt for migration steps.
 Use the separate files to set up individual groups or to assign operations manually.
 Files 01, 02, and 04 contain groups. Files 03 and 05 contain the Auctioning operations.
 The supplemental import and change list are intended for older profiles.

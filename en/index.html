@@ -69,8 +69,8 @@
         <article class="card">
           <p class="index-label">4,394 item IDs</p>
           <h3>Bind on Equip</h3>
-          <p>A single group for items that bind when equipped.</p>
-          <a class="button secondary" href="../downloads/02-Bind-on-Equip.txt" download>Download BoE group TXT</a>
+          <p>Weapons by type and armor by material and slot, plus accessories, bags, relics, cosmetics, and fishing poles. <a class="text-link" href="#boe-update">Update an existing group</a></p>
+          <a class="button secondary" href="../downloads/02-Bind-on-Equip.txt" download>Download structured BoE group</a>
         </article>
         <article class="card">
           <p class="index-label">15,804 item IDs</p>
@@ -112,6 +112,20 @@
               <li>Other Items <strong>Forever Other Items - Sell</strong></li>
             </ul>
           </details>
+          <div class="boe-update" id="boe-update">
+            <h3>Update an existing BoE group</h3>
+            <p>Use the structure update if you already use our flat <strong>WoW Forever - Bind on Equip</strong> group alongside <strong>Crafting Materials</strong>.</p>
+            <ol>
+              <li>Import the <strong>BoE Structure Update</strong> through <strong>Groups → Import group</strong>. In <strong>Import Summary</strong>, enable <strong>Move N already grouped items?</strong> if TSM displays it.</li>
+              <li>Expand <strong>WoW Forever - BoE Structure Update</strong>. In the group tree on the left, drag each of its seven subgroups onto your existing <strong>WoW Forever - Bind on Equip</strong> group name. The full import places this group under <strong>WoW Forever</strong>.</li>
+              <li>Under <strong>Operations → Auctioning Operations</strong>, check that <strong>Forever BoE - Sell</strong> is assigned to the existing parent group. The subgroups inherit its Auctioning operation.</li>
+            </ol>
+            <p>The structure update contains 4,367 IDs. The 27 overlapping IDs are reserved for <strong>Crafting Materials</strong>.</p>
+            <div class="actions">
+              <a class="button secondary" href="../downloads/BoE-Structure-Update.txt" download>Download BoE Structure Update</a>
+              <a class="text-link" href="../downloads/TSM-BoE-Guide-DE-EN.txt" download>Download the BoE guide</a>
+            </div>
+          </div>
           <p class="market-note">The price formulas use <code>DBMarket</code> or <code>DBRegionMarketAvg</code>. TSM needs at least one of these prices for each item in a Post Scan.</p>
           <p><a class="text-link" href="../downloads/TSM-Quick-Start.txt" download>Download the quick start guide</a></p>
         </div>
