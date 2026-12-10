@@ -8,8 +8,6 @@ WoW Forever TSM-Profil | Stand 10. Dezember 2026
    Unter WoW Forever liegen die drei eingerichteten Gruppen mit ihren Verkaufsoperationen.
 
 Der Vollimport enthält 20.747 verschiedene Item-IDs. Bei 27 Überschneidungen haben Handwerksmaterialien Vorrang.
-Die BoE-Gruppe enthält sieben Hauptkategorien nach Itemtyp. Wenn du bereits die flache
-BoE-Gruppe verwendest, findest du die Umstellung in TSM-BoE-Guide-DE-EN.txt.
 Die getrennten Dateien sind für eine manuelle Einrichtung oder einzelne Gruppen gedacht.
 Dateien 01, 02 und 04 enthalten die Gruppen. Dateien 03 und 05 enthalten die Verkaufsoperationen.
 Der Ergänzungsimport und die Änderungsliste sind für ältere Profile gedacht.

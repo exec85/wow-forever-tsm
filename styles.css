@@ -102,10 +102,6 @@ details ol { padding-left: 1.45rem; }
 details li + li { margin-top: .5rem; }
 .operation-map { list-style: none; margin-block: 0; padding-left: 0; }
 .operation-map li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem .75rem; padding: .5rem .75rem; background: var(--deep); border-radius: .2rem; }
-.boe-update { margin-top: 1.65rem; padding-top: 1.35rem; border-top: 1px solid #4d5958; scroll-margin-top: 1.5rem; }
-.boe-update ol { padding-left: 1.45rem; }
-.boe-update li + li { margin-top: .55rem; }
-.boe-update .actions { margin-top: .9rem; }
 strong { color: var(--text); }
 code { padding: .11em .3em; border-radius: .16em; background: var(--deep); color: var(--gold); font-size: .92em; }
 .market-note { margin-top: 1.25rem; }

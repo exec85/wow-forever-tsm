@@ -6,8 +6,6 @@
 
 Das kostenlose TSM-Profil für WoW Forever umfasst einen Komplettimport, einzelne Gruppendateien, Verkaufsoperationen und die 398 Ergänzungen vom 10. Dezember 2026. Auf der Seite schaltest du oben zwischen **DE** und **EN** um. Beide Fassungen verwenden dieselben TSM-Importe.
 
-Die BoE-Gruppe ist im Komplettimport und in der separaten BoE-Datei nach Itemtyp gegliedert. Für eine bereits eingerichtete flache BoE-Gruppe gibt es das [BoE-Strukturupdate](downloads/BoE-Structure-Update.txt) und eine [Anleitung auf Deutsch und Englisch](downloads/TSM-BoE-Guide-DE-EN.txt).
-
 ### Auf GitHub Pages veröffentlichen
 
 1. Entpacke das GitHub-Pages-ZIP. Erstelle ein **öffentliches Repository** namens `wow-forever-tsm`. Aktiviere **Add a README file**, damit GitHub den Branch `main` anlegt.
@@ -20,8 +18,6 @@ Für eine lokale Vorschau öffne `index.html` oder `en/index.html` im Browser. A
 ## English
 
 The free WoW Forever TSM profile includes a full import, individual group files, Auctioning operations, and the 398 additions from December 10, 2026. Use **DE** or **EN** at the top of the page to switch languages. Both versions use the same TSM imports.
-
-The full import and the separate BoE file organize Bind-on-Equip items by type. If you already use the original flat group, use the [BoE Structure Update](downloads/BoE-Structure-Update.txt) and the [English and German guide](downloads/TSM-BoE-Guide-DE-EN.txt).
 
 ### Publish on GitHub Pages
 

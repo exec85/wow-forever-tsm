@@ -29,7 +29,6 @@ Die Verkaufsoperationen kommen aus den vorhandenen TSM-Gruppen.
 
 Ergänzungsgruppe -> Zielgruppe
 Bind on Equip Additions -> WoW Forever - Bind on Equip
-  Bei einer strukturierten BoE-Gruppe ziehe Ancient Verdict nach Weapons > Two-Handed Maces und Dream's Divide nach Weapons > Daggers. Das BoE-Strukturupdate enthält bereits beide Items.
 Mount Additions -> WoW Forever - Other Items > Collections > Mounts
 Companion Pet Additions -> WoW Forever - Other Items > Collections > Companion Pets
 Toy Additions -> WoW Forever - Other Items > Collections > Toys

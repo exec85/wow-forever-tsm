@@ -29,7 +29,6 @@ groups inside it.
 
 Supplemental group -> Target group
 Bind on Equip Additions -> WoW Forever - Bind on Equip
-  For a structured BoE group, drag Ancient Verdict to Weapons > Two-Handed Maces and Dream's Divide to Weapons > Daggers. The BoE Structure Update already includes both items.
 Mount Additions -> WoW Forever - Other Items > Collections > Mounts
 Companion Pet Additions -> WoW Forever - Other Items > Collections > Companion Pets
 Toy Additions -> WoW Forever - Other Items > Collections > Toys
