@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#101619">
   <title>WoW Forever · TSM Profile</title>
   <link rel="stylesheet" href="../styles.css">
-  <script src="../app.js" defer></script>
+  <script src="../app.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#downloads">Skip to downloads</a>
@@ -45,13 +45,13 @@
       <div><dt>Data as of</dt><dd><time datetime="2026-12-10">Dec 10, 2026</time></dd></div>
     </dl>
 
-    <section id="downloads" class="shell section" aria-labelledby="profile-title">
+    <section id="downloads" class="shell section" aria-labelledby="profile-title" data-copy-success="Import string copied." data-copy-error="Download the TXT file and copy the string from there.">
       <h2 id="profile-title">Download the profile</h2>
-      <div class="feature" id="complete-import">
+      <div class="feature" id="complete-import" data-copy-import>
         <div>
           <h3>One import for a fresh profile</h3>
           <p>All three groups and their assigned Auctioning operations in one string.</p>
-          <output class="copy-status" id="copy-status" role="status" data-success="Import string copied." data-error="Download the TXT file and copy the string from there."></output>
+          <output class="copy-status" id="copy-status" role="status"></output>
         </div>
         <div class="actions">
           <a class="button primary" id="full-import" href="../downloads/00-WoW-Forever-TSM-Komplett.txt" download>Download the full import</a>
@@ -60,23 +60,35 @@
       </div>
       <p class="bundle"><a class="text-link" href="../downloads/WoW-Forever-TSM-2026-12-10.zip" download>Download all files as ZIP</a></p>
       <div class="group-grid" aria-label="Individual group downloads">
-        <article class="card">
+        <article class="card" data-copy-import>
           <p class="index-label">576 item IDs</p>
           <h3>Crafting Materials</h3>
           <p>From ores and herbs to meat, fish, and other cooking ingredients.</p>
-          <a class="button secondary" href="../downloads/01-Handwerksmaterialien.txt" download>Download materials TXT</a>
+          <div class="actions">
+            <button class="button secondary" type="button" aria-label="Copy import string for Crafting Materials" hidden>Copy import string</button>
+            <a class="text-link" href="../downloads/01-Handwerksmaterialien.txt" aria-label="Download TXT for Crafting Materials" download>Download TXT</a>
+          </div>
+          <output class="copy-status" role="status"></output>
         </article>
-        <article class="card">
+        <article class="card" data-copy-import>
           <p class="index-label">4,394 item IDs</p>
           <h3>Bind on Equip</h3>
           <p>Weapons by type and armor by material and slot, plus accessories, bags, relics, cosmetics, and fishing poles. <a class="text-link" href="#boe-update">Update an existing group</a></p>
-          <a class="button secondary" href="../downloads/02-Bind-on-Equip.txt" download>Download structured BoE group</a>
+          <div class="actions">
+            <button class="button secondary" type="button" aria-label="Copy import string for Bind on Equip" hidden>Copy import string</button>
+            <a class="text-link" href="../downloads/02-Bind-on-Equip.txt" aria-label="Download TXT for Bind on Equip" download>Download TXT</a>
+          </div>
+          <output class="copy-status" role="status"></output>
         </article>
-        <article class="card">
+        <article class="card" data-copy-import>
           <p class="index-label">15,804 item IDs</p>
           <h3>Other Items</h3>
           <p>Other items sorted into categories such as recipes, collectibles, and raid gear.</p>
-          <a class="button secondary" href="../downloads/04-Uebrige-Gegenstaende.txt" download>Download other items TXT</a>
+          <div class="actions">
+            <button class="button secondary" type="button" aria-label="Copy import string for Other Items" hidden>Copy import string</button>
+            <a class="text-link" href="../downloads/04-Uebrige-Gegenstaende.txt" aria-label="Download TXT for Other Items" download>Download TXT</a>
+          </div>
+          <output class="copy-status" role="status"></output>
         </article>
       </div>
       <div class="inline-links">

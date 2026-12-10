@@ -1,23 +1,37 @@
-const copyButton = document.querySelector('#copy-import');
-const importFile = document.querySelector('#full-import');
-const copyStatus = document.querySelector('#copy-status');
+const imports = document.querySelector('[data-copy-success]');
+const clipboard = navigator.clipboard;
 
-if (copyButton && importFile && copyStatus && navigator.clipboard && location.protocol !== 'file:') {
-  copyButton.hidden = false;
+if (imports && clipboard?.writeText && location.protocol !== 'file:') {
+  for (const group of imports.querySelectorAll('[data-copy-import]')) {
+    const copyButton = group.querySelector('button');
+    const importFile = group.querySelector('a[download]');
+    const copyStatus = group.querySelector('output');
+    copyButton.hidden = false;
 
-  copyButton.addEventListener('click', async () => {
-    copyButton.disabled = true;
-    copyStatus.textContent = '';
+    copyButton.addEventListener('click', async () => {
+      copyButton.disabled = true;
+      copyStatus.textContent = '';
 
-    try {
-      const response = await fetch(importFile.href);
-      if (!response.ok) throw new Error('Import file is unavailable');
-      await navigator.clipboard.writeText((await response.text()).trim());
-      copyStatus.textContent = copyStatus.dataset.success;
-    } catch {
-      copyStatus.textContent = copyStatus.dataset.error;
-    } finally {
-      copyButton.disabled = false;
-    }
-  });
+      try {
+        const importText = fetch(importFile.href).then(async response => {
+          if (!response.ok) throw new Error('Import file is unavailable');
+          return (await response.text()).trim();
+        });
+
+        if (typeof ClipboardItem === 'function' && clipboard.write) {
+          const blob = importText.then(value => new Blob([value], {type: 'text/plain'}));
+          // Start the clipboard write within the click gesture while the download finishes.
+          const write = clipboard.write([new ClipboardItem({'text/plain': blob})]);
+          await Promise.all([blob, write]);
+        } else {
+          await clipboard.writeText(await importText);
+        }
+        copyStatus.textContent = imports.dataset.copySuccess;
+      } catch {
+        copyStatus.textContent = imports.dataset.copyError;
+      } finally {
+        copyButton.disabled = false;
+      }
+    });
+  }
 }

@@ -85,6 +85,8 @@ p { margin: .75rem 0 0; }
 .card { display: flex; align-items: flex-start; flex-direction: column; min-width: 0; padding: 1.36rem; background: var(--surface); border: 1px solid var(--line); border-radius: .6rem; }
 .card h3 { margin-bottom: .15rem; }
 .card p:not(.index-label) { flex: 1; margin-bottom: 1.2rem; }
+.card .actions { gap: .45rem .7rem; }
+.card .actions a { font-size: .9rem; }
 .inline-links { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.2rem; margin-top: 1.25rem; }
 .inline-links h3 { font: 650 1rem/1.4 var(--body); }
 .inline-links a, .text-link { color: var(--gold); font-weight: 600; }
