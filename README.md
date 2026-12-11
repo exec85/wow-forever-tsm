@@ -4,7 +4,7 @@
 
 ## Deutsch
 
-Das kostenlose TSM-Profil für WoW Forever umfasst einen Komplettimport, einzelne Gruppendateien, Verkaufsoperationen und die 398 Ergänzungen vom 10. Dezember 2026. Auf der Seite schaltest du oben zwischen **DE** und **EN** um. Beide Fassungen verwenden dieselben TSM-Importe.
+Das kostenlose TSM-Profil für WoW Forever umfasst einen Komplettimport, einzelne Gruppendateien, drei Verkaufsoperationen, zwei Crafting-Operationen und die 398 Ergänzungen vom 10. Dezember 2026. Auf der Seite schaltest du oben zwischen **DE** und **EN** um. Beide Fassungen verwenden dieselben TSM-Importe.
 
 Die BoE-Gruppe heißt in allen Importen `WoW Forever - Bind on Equip`. Für die Umstellung einer bereits eingerichteten flachen Gruppe gibt es den [BoE-Import für bestehende Profile](downloads/BoE-Structure-Update.txt) und eine [Anleitung auf Deutsch und Englisch](downloads/TSM-BoE-Guide-DE-EN.txt).
 
@@ -19,7 +19,7 @@ Für eine lokale Vorschau öffne `index.html` oder `en/index.html` im Browser. A
 
 ## English
 
-The free WoW Forever TSM profile includes a full import, individual group files, Auctioning operations, and the 398 additions from December 10, 2026. Use **DE** or **EN** at the top of the page to switch languages. Both versions use the same TSM imports.
+The free WoW Forever TSM profile includes a full import, individual group files, three Auctioning operations, two Crafting operations, and the 398 additions from December 10, 2026. Use **DE** or **EN** at the top of the page to switch languages. Both versions use the same TSM imports.
 
 The BoE group is named `WoW Forever - Bind on Equip` in every import. To migrate the original flat group, use the [BoE import for existing profiles](downloads/BoE-Structure-Update.txt) and the [English and German guide](downloads/TSM-BoE-Guide-DE-EN.txt).
 

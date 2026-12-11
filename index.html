@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kostenloses TradeSkillMaster-Profil für WoW Forever mit Handwerksmaterialien, BoEs, weiteren Items und drei Verkaufsoperationen.">
+  <meta name="description" content="Kostenloses TradeSkillMaster-Profil für WoW Forever mit Item-Gruppen sowie Verkaufs- und Crafting-Operationen.">
   <meta name="theme-color" content="#101619">
   <title>WoW Forever · TSM-Profil</title>
   <link rel="stylesheet" href="./styles.css">
@@ -31,7 +31,7 @@
       <div class="shell hero-inner">
         <p class="eyebrow">TradeSkillMaster für WoW Forever</p>
         <h1 id="page-title">Dein TSM-Profil<br>für <em>WoW Forever.</em></h1>
-        <p class="hero-description">Handwerksmaterialien, Bind on Equip und weitere Items in fertigen Gruppen. Drei Verkaufsoperationen für deinen nächsten Post Scan.</p>
+        <p class="hero-description">Handwerksmaterialien, Bind on Equip und weitere Items in fertigen Gruppen. Mit Operationen für den Auktionshausverkauf und das Nachproduzieren.</p>
         <div class="actions">
           <a class="button primary" href="#profil">Profil herunterladen</a>
           <a class="button hero-secondary" href="#einrichtung">Einrichtung ansehen</a>
@@ -41,7 +41,7 @@
 
     <dl class="shell stats" aria-label="Profilumfang">
       <div><dt>Verschiedene Item-IDs</dt><dd>20.747</dd></div>
-      <div><dt>Verkaufsoperationen</dt><dd>3</dd></div>
+      <div><dt>Verkaufs- und Crafting-Operationen</dt><dd>5</dd></div>
       <div><dt>Datenstand</dt><dd><time datetime="2026-12-10">10. Dez. 2026</time></dd></div>
     </dl>
 
@@ -50,7 +50,7 @@
       <div class="feature" id="vollimport" data-copy-import>
         <div>
           <h3>Ein Import für ein frisches Profil</h3>
-          <p>Alle drei Gruppen und ihre zugewiesenen Verkaufsoperationen in einem String.</p>
+          <p>Alle drei Gruppen mit zugewiesenen Verkaufs- und Crafting-Operationen in einem String.</p>
           <output class="copy-status" id="copy-status" role="status"></output>
         </div>
         <div class="actions">
@@ -95,6 +95,7 @@
         <h3>Verkaufsoperationen einzeln</h3>
         <a href="./downloads/03-TSM-Verkaufsoperationen.txt" download>Materialien und BoEs als TXT</a>
         <a href="./downloads/05-TSM-Verkaufsoperation-Uebrige-Items.txt" download>Verkaufsoperation für weitere Items als TXT</a>
+        <a href="#crafting">Crafting-Operationen einrichten</a>
       </div>
     </section>
 
@@ -144,6 +145,30 @@
         </div>
       </section>
     </div>
+
+    <section id="crafting" class="shell section guide" aria-labelledby="crafting-title">
+      <div>
+        <h2 id="crafting-title">Crafting-Operationen</h2>
+        <p>TSM schlägt über <strong>Restock Groups</strong> passende Rezepte vor. Die Regeln berücksichtigen deinen Bestand, Herstellkosten und verfügbare Auktionshauspreise.</p>
+        <p><a class="button secondary" href="./downloads/06-TSM-Crafting-Operations.txt" download>Crafting-Operationen als TXT</a></p>
+      </div>
+      <div>
+        <ul class="operation-map">
+          <li><strong>Forever Crafting - Gear</strong> Zielbestand 1, Mindestgewinn 20&nbsp;% der Herstellkosten oder 50 Silber, je nachdem, was höher ist.</li>
+          <li><strong>Forever Crafting - Consumables and Materials</strong> Zielbestand 10, Mindestgewinn 15&nbsp;% der Herstellkosten oder 10 Silber, je nachdem, was höher ist.</li>
+        </ul>
+        <p>Als geschätzter Verkaufserlös zählen 90&nbsp;% von <code>DBMarket</code>, ersatzweise 90&nbsp;% von <code>DBRegionMarketAvg</code>. TSM braucht ein bekanntes Rezept und gültige Preis- und Kostendaten.</p>
+        <details>
+          <summary>In ein bestehendes Profil übernehmen</summary>
+          <ol>
+            <li>Importiere <strong>06-TSM-Crafting-Operations.txt</strong> über <strong>Groups → Import group</strong> mit <strong>Include operations?</strong>. TSM legt dabei eine leere Importgruppe für die Operationen an.</li>
+            <li>Wähle die jeweilige Gruppe. Aktiviere unter <strong>Operations → Crafting Operations</strong> die Option <strong>Override Parent Operations</strong>. Entferne bei Bedarf <strong>#Default</strong> und wähle die neue Regel über <strong>Add More Operations</strong>.</li>
+            <li>Weise <strong>Forever Crafting - Gear</strong> an <strong>WoW Forever</strong> zu. Bei separat importierten Gruppen ist das Ziel <strong>WoW Forever - Bind on Equip</strong> und <strong>WoW Forever - Other Items</strong>.</li>
+            <li>Weise <strong>Forever Crafting - Consumables and Materials</strong> an <strong>WoW Forever - Crafting Materials</strong> und <strong>WoW Forever - Other Items → Consumables</strong> zu.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
 
     <section class="shell section update" aria-labelledby="update-title">
       <div>

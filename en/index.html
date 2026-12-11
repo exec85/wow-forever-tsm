@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Free TradeSkillMaster profile for WoW Forever with crafting materials, Bind-on-Equip gear, other items, and three Auctioning operations.">
+  <meta name="description" content="Free TradeSkillMaster profile for WoW Forever with item groups, Auctioning operations, and Crafting operations.">
   <meta name="theme-color" content="#101619">
   <title>WoW Forever · TSM Profile</title>
   <link rel="stylesheet" href="../styles.css">
@@ -31,7 +31,7 @@
       <div class="shell hero-inner">
         <p class="eyebrow">TradeSkillMaster for WoW Forever</p>
         <h1 id="page-title">Your TSM profile<br>for <em>WoW Forever.</em></h1>
-        <p class="hero-description">Ready-to-import groups for crafting materials, Bind-on-Equip items, and more. Three Auctioning operations for your next Post Scan.</p>
+        <p class="hero-description">Ready-to-import groups for crafting materials, Bind-on-Equip items, and more, with operations for posting auctions and crafting to restock.</p>
         <div class="actions">
           <a class="button primary" href="#downloads">Download the profile</a>
           <a class="button hero-secondary" href="#setup">View setup instructions</a>
@@ -41,7 +41,7 @@
 
     <dl class="shell stats" aria-label="Profile contents">
       <div><dt>Unique item IDs</dt><dd>20,747</dd></div>
-      <div><dt>Auctioning operations</dt><dd>3</dd></div>
+      <div><dt>Auctioning and Crafting operations</dt><dd>5</dd></div>
       <div><dt>Data as of</dt><dd><time datetime="2026-12-10">Dec 10, 2026</time></dd></div>
     </dl>
 
@@ -50,7 +50,7 @@
       <div class="feature" id="complete-import" data-copy-import>
         <div>
           <h3>One import for a fresh profile</h3>
-          <p>All three groups and their assigned Auctioning operations in one string.</p>
+          <p>All three groups and their assigned Auctioning and Crafting operations in one string.</p>
           <output class="copy-status" id="copy-status" role="status"></output>
         </div>
         <div class="actions">
@@ -95,6 +95,7 @@
         <h3>Individual Auctioning operations</h3>
         <a href="../downloads/03-TSM-Verkaufsoperationen.txt" download>Operations for materials and BoEs</a>
         <a href="../downloads/05-TSM-Verkaufsoperation-Uebrige-Items.txt" download>Operation for other items</a>
+        <a href="#crafting">Set up Crafting operations</a>
       </div>
     </section>
 
@@ -144,6 +145,30 @@
         </div>
       </section>
     </div>
+
+    <section id="crafting" class="shell section guide" aria-labelledby="crafting-title">
+      <div>
+        <h2 id="crafting-title">Crafting operations</h2>
+        <p>Use <strong>Restock Groups</strong> to queue eligible recipes based on your inventory, crafting costs, and available Auction House prices.</p>
+        <p><a class="button secondary" href="../downloads/06-TSM-Crafting-Operations.txt" download>Download Crafting operations</a></p>
+      </div>
+      <div>
+        <ul class="operation-map">
+          <li><strong>Forever Crafting - Gear</strong> Target stock 1, with estimated profit of at least 20% of crafting cost or 50 silver, whichever is higher.</li>
+          <li><strong>Forever Crafting - Consumables and Materials</strong> Target stock 10, with estimated profit of at least 15% of crafting cost or 10 silver, whichever is higher.</li>
+        </ul>
+        <p>Estimated proceeds use 90% of <code>DBMarket</code>, with 90% of <code>DBRegionMarketAvg</code> as a fallback. TSM needs a known recipe and valid price and cost data.</p>
+        <details>
+          <summary>Add to an existing profile</summary>
+          <ol>
+            <li>Import <strong>06-TSM-Crafting-Operations.txt</strong> through <strong>Groups → Import group</strong> with <strong>Include operations?</strong> enabled. TSM creates an empty group to import the operations.</li>
+            <li>Select the target group, open <strong>Operations → Crafting Operations</strong>, and enable <strong>Override Parent Operations</strong>. Remove <strong>#Default</strong> if needed and choose the new rule under <strong>Add More Operations</strong>.</li>
+            <li>Assign <strong>Forever Crafting - Gear</strong> to <strong>WoW Forever</strong>. If you imported the groups separately, assign it to <strong>WoW Forever - Bind on Equip</strong> and <strong>WoW Forever - Other Items</strong>.</li>
+            <li>Assign <strong>Forever Crafting - Consumables and Materials</strong> to <strong>WoW Forever - Crafting Materials</strong> and <strong>WoW Forever - Other Items → Consumables</strong>.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
 
     <section class="shell section update" aria-labelledby="update-title">
       <div>

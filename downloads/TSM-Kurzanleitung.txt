@@ -5,7 +5,7 @@ WoW Forever TSM-Profil | Stand 10. Dezember 2026
 2. Unter Groups oben links auf Import group klicken. Die TXT-Datei
    00-WoW-Forever-TSM-Komplett.txt öffnen und den gesamten Inhalt in Import String einfügen.
 3. Import Summary öffnen, Include operations? aktiviert lassen und Import klicken.
-   Unter WoW Forever liegen die drei eingerichteten Gruppen mit ihren Verkaufsoperationen.
+   Unter WoW Forever liegen die drei Gruppen mit zugewiesenen Verkaufs- und Crafting-Operationen.
 
 Der Vollimport enthält 20.747 verschiedene Item-IDs. Bei 27 Überschneidungen haben Handwerksmaterialien Vorrang.
 Die BoE-Gruppe enthält sieben Hauptkategorien nach Itemtyp. Wenn du bereits die flache
@@ -15,3 +15,23 @@ Dateien 01, 02 und 04 enthalten die Gruppen. Dateien 03 und 05 enthalten die Ver
 Der Ergänzungsimport und die Änderungsliste sind für ältere Profile gedacht.
 
 Die Preisformeln verwenden DBMarket oder DBRegionMarketAvg als Referenz.
+
+Crafting-Operationen
+
+Im Vollimport sind die Crafting-Operationen bereits zugewiesen. Öffne dein Berufsfenster
+und wähle über Restock Groups die Gruppen, für die du passende Rezepte in die Warteschlange übernehmen möchtest.
+
+Hast du das Profil bereits eingerichtet, importiere nur 06-TSM-Crafting-Operations.txt
+über Groups > Import group mit Include operations?. TSM legt eine leere Importgruppe an.
+Wähle die jeweilige Zielgruppe. Aktiviere unter Operations > Crafting Operations
+Override Parent Operations, entferne bei Bedarf #Default und nutze Add More Operations.
+
+- Forever Crafting - Gear an WoW Forever zuweisen. Bei separat importierten
+  Gruppen an WoW Forever - Bind on Equip und WoW Forever - Other Items zuweisen.
+  Zielbestand 1, Mindestgewinn max(20% crafting, 50s).
+- Forever Crafting - Consumables and Materials an WoW Forever - Crafting Materials
+  und WoW Forever - Other Items > Consumables zuweisen.
+  Zielbestand 10, Mindestgewinn max(15% crafting, 10s).
+
+Die Regeln gelten für Gegenstände, die du selbst herstellen kannst.
+Als geschätzter Verkaufserlös zählen 90 % von DBMarket, ersatzweise 90 % von DBRegionMarketAvg.
