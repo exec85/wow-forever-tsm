@@ -2,6 +2,8 @@ WoW Forever | Structured Bind on Equip group
 
 DEUTSCH
 
+Die dauerhafte BoE-Gruppe heißt in allen Importen WoW Forever - Bind on Equip.
+
 Die sieben Hauptkategorien heißen Accessories, Armor, Bags, Cosmetics,
 Fishing Poles, Relics und Weapons. Armor ist etwa in Cloth, Leather, Mail
 und Plate unterteilt und dort nach Slot sortiert. Weapons ist nach Waffentyp
@@ -29,7 +31,8 @@ Vorhandene flache BoE-Gruppe zusammen mit Crafting Materials umstellen
    Move N already grouped items?, falls es angezeigt wird, und klicke Import.
    Das verschiebt die 4.367 enthaltenen IDs aus ihren bisherigen Gruppen.
    Die 27 gemeinsamen IDs sind in Crafting Materials vorgesehen.
-2. Klappe im linken Gruppenbaum WoW Forever - BoE Structure Update auf.
+2. Klappe im linken Gruppenbaum die neu importierte Gruppe oben auf. Wenn dort
+   schon WoW Forever - Bind on Equip liegt, hängt TSM an den neuen Import eine Zahl an.
    Ziehe jede der sieben direkt darunterliegenden Kategorien mit der linken
    Maustaste auf den Namen deiner bestehenden Gruppe WoW Forever - Bind on Equip.
    Wenn du den bisherigen Vollimport genutzt hast, liegt sie unter WoW Forever.
@@ -37,11 +40,21 @@ Vorhandene flache BoE-Gruppe zusammen mit Crafting Materials umstellen
    ob ihr die gewünschte Operation, etwa Forever BoE - Sell, zugewiesen ist.
    Die verschobenen Untergruppen erben diese Operation vom Ziel.
 
+Frühere Importgruppe bereits vorhanden
+
+Wenn du WoW Forever - BoE Structure Update schon importiert hast, verwende sie
+in Schritt 2 als Quelle. Falls WoW Forever - Bind on Equip bei dir noch fehlt,
+wähle die bisherige Importgruppe, klicke auf den Stift Rename this group,
+gib WoW Forever - Bind on Equip ein und bestätige mit Enter. Weise der Gruppe
+bei Bedarf unter Operations > Auctioning Operations Forever BoE - Sell zu.
+
 Wenn du bisher ausschließlich die flache BoE-Gruppe mit allen 4.394 IDs
 verwendest, kannst du für Schritt 1 die vollständige 02-Bind-on-Equip.txt nehmen.
 Ziehe in Schritt 2 die Kategorien aus der zusätzlich importierten Gruppe auf deine bisherige Gruppe.
 
 ENGLISH
+
+The permanent BoE group is named WoW Forever - Bind on Equip in every import.
 
 The seven main categories are Accessories, Armor, Bags, Cosmetics, Fishing Poles,
 Relics, and Weapons. Armor includes Cloth, Leather, Mail, and Plate, each sorted
@@ -69,13 +82,23 @@ Update an existing flat BoE group used with Crafting Materials
    Move N already grouped items? if it appears, then click Import.
    This moves the 4,367 included item IDs from their previous groups.
    The 27 shared IDs are reserved for Crafting Materials.
-2. In the group tree on the left, expand WoW Forever - BoE Structure Update.
+2. In the group tree on the left, expand the newly imported group at the top level.
+   If WoW Forever - Bind on Equip already exists at that level, TSM adds a number
+   to the new import.
    Left-drag each of its seven immediate subgroups onto the name of your existing
    WoW Forever - Bind on Equip group. If you used the previous full import,
    this group is under WoW Forever.
 3. Select the existing BoE group. Under Operations > Auctioning Operations,
    check for your preferred operation, such as Forever BoE - Sell. The moved
    subgroups inherit this operation from their destination group.
+
+Already imported the old group
+
+If you already imported WoW Forever - BoE Structure Update, use it as the source
+in step 2. If you have no existing WoW Forever - Bind on Equip group, select the
+imported group, click the Rename this group pencil, enter WoW Forever - Bind on Equip,
+and press Enter. Assign Forever BoE - Sell under Operations > Auctioning Operations
+if needed.
 
 If you only use the flat BoE group with all 4,394 IDs, you can use
 02-Bind-on-Equip.txt in step 1. In step 2, drag the new categories from
