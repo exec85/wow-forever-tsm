@@ -2,104 +2,50 @@ WoW Forever | Structured Bind on Equip group
 
 DEUTSCH
 
-Die dauerhafte BoE-Gruppe heißt in allen Importen WoW Forever - Bind on Equip.
+Die Gruppe WoW Forever - Bind on Equip umfasst sieben Hauptkategorien. Dazu zählen
+Accessories, Armor, Bags, Cosmetics, Fishing Poles, Relics und Weapons. Armor ist etwa
+in Cloth, Leather, Mail und Plate unterteilt und dort nach Slot sortiert. Weapons
+ist nach Waffentyp gegliedert, etwa Daggers und Two-Handed Maces.
 
-Die sieben Hauptkategorien heißen Accessories, Armor, Bags, Cosmetics,
-Fishing Poles, Relics und Weapons. Armor ist etwa in Cloth, Leather, Mail
-und Plate unterteilt und dort nach Slot sortiert. Weapons ist nach Waffentyp
-gegliedert, etwa Daggers und Two-Handed Maces.
+Vollimport
 
-Frisches TSM-Profil
+Öffne /tsm und wähle Groups > Import group. Kopiere den gesamten Inhalt von
+00-WoW-Forever-TSM-Komplett.txt in Import String. Lass bei Import Summary
+Include operations? aktiviert und klicke Import. Die BoE-Untergruppen erben
+ihre Verkaufsoperation von WoW Forever > WoW Forever - Bind on Equip.
 
-1. Öffne /tsm, dann Groups und das Symbol Import group oberhalb des Gruppenbaums.
-2. Für das komplette Profil kopiere den gesamten Inhalt von
-   00-WoW-Forever-TSM-Komplett.txt in Import String. Lass bei Import Summary
-   Include operations? aktiviert und klicke Import. Die BoE-Untergruppen erben
-   ihre Verkaufsoperation von WoW Forever > WoW Forever - Bind on Equip.
-3. Für die BoE-Gruppe einzeln nutze 02-Bind-on-Equip.txt in Import String.
-   Wenn du auch Crafting Materials verwendest, importiere die Materialien zuerst
+Einzelne BoE-Gruppe importieren
+
+1. Importiere 02-Bind-on-Equip.txt über Groups > Import group. Wenn du auch
+   Crafting Materials verwenden möchtest, importiere die Materialien zuerst
    und lass beim BoE-Import Move 27 already grouped items? deaktiviert.
-   Für den Verkauf kannst du 03-TSM-Verkaufsoperationen.txt ebenfalls über
-   Import group einlesen und am BoE-Gruppenkopf unter Operations > Auctioning Operations
-   über Override Parent Operations und Add More Operations die Operation
-   Forever BoE - Sell zuweisen. Falls dort #Default steht, entferne es aus der Gruppe.
-
-Vorhandene flache BoE-Gruppe zusammen mit Crafting Materials umstellen
-
-1. Kopiere den gesamten Inhalt von BoE-Structure-Update.txt über
-   /tsm > Groups > Import group in Import String. Aktiviere bei Import Summary
-   Move N already grouped items?, falls es angezeigt wird, und klicke Import.
-   Das verschiebt die 4.367 enthaltenen IDs aus ihren bisherigen Gruppen.
-   Die 27 gemeinsamen IDs sind in Crafting Materials vorgesehen.
-2. Klappe im linken Gruppenbaum die neu importierte Gruppe oben auf. Wenn dort
-   schon WoW Forever - Bind on Equip liegt, hängt TSM an den neuen Import eine Zahl an.
-   Ziehe jede der sieben direkt darunterliegenden Kategorien mit der linken
-   Maustaste auf den Namen deiner bestehenden Gruppe WoW Forever - Bind on Equip.
-   Wenn du den bisherigen Vollimport genutzt hast, liegt sie unter WoW Forever.
-3. Wähle die bisherige BoE-Gruppe und kontrolliere unter Operations > Auctioning Operations,
-   ob ihr die gewünschte Operation, etwa Forever BoE - Sell, zugewiesen ist.
-   Die verschobenen Untergruppen erben diese Operation vom Ziel.
-
-Frühere Importgruppe bereits vorhanden
-
-Wenn du WoW Forever - BoE Structure Update schon importiert hast, verwende sie
-in Schritt 2 als Quelle. Falls WoW Forever - Bind on Equip bei dir noch fehlt,
-wähle die bisherige Importgruppe, klicke auf den Stift Rename this group,
-gib WoW Forever - Bind on Equip ein und bestätige mit Enter. Weise der Gruppe
-bei Bedarf unter Operations > Auctioning Operations Forever BoE - Sell zu.
-
-Wenn du bisher ausschließlich die flache BoE-Gruppe mit allen 4.394 IDs
-verwendest, kannst du für Schritt 1 die vollständige 02-Bind-on-Equip.txt nehmen.
-Ziehe in Schritt 2 die Kategorien aus der zusätzlich importierten Gruppe auf deine bisherige Gruppe.
+2. Importiere 03-TSM-Verkaufsoperationen.txt ebenfalls über Groups > Import group
+   und lass Include operations? aktiviert.
+3. Wähle WoW Forever - Bind on Equip. Aktiviere unter Operations > Auctioning
+   Operations die Option Override Parent Operations. Entferne bei Bedarf #Default
+   und weise über Add More Operations die Regel Forever BoE - Sell zu.
 
 ENGLISH
 
-The permanent BoE group is named WoW Forever - Bind on Equip in every import.
+The WoW Forever - Bind on Equip group contains seven main categories. They are
+Accessories, Armor, Bags, Cosmetics, Fishing Poles, Relics, and Weapons. Armor
+includes Cloth, Leather, Mail, and Plate, each sorted by slot. Weapons are grouped
+by type, such as Daggers and Two-Handed Maces.
 
-The seven main categories are Accessories, Armor, Bags, Cosmetics, Fishing Poles,
-Relics, and Weapons. Armor includes Cloth, Leather, Mail, and Plate, each sorted
-by slot. Weapons are grouped by type, such as Daggers and Two-Handed Maces.
+Full import
 
-Fresh TSM profile
+Open /tsm and choose Groups > Import group. Paste the entire contents of
+00-WoW-Forever-TSM-Komplett.txt into Import String. Leave Include operations?
+enabled in Import Summary and click Import. The BoE subgroups inherit their
+Auctioning operation from WoW Forever > WoW Forever - Bind on Equip.
 
-1. Open /tsm, select Groups, and click the Import group icon above the group tree.
-2. For the entire profile, paste the full contents of 00-WoW-Forever-TSM-Komplett.txt
-   into Import String. In Import Summary, leave Include operations? enabled and
-   click Import. The BoE subgroups inherit their Auctioning operation from
-   WoW Forever > WoW Forever - Bind on Equip.
-3. For the standalone BoE group, use 02-Bind-on-Equip.txt in Import String.
-   If you also use Crafting Materials, import the materials first and leave
+Import just the BoE group
+
+1. Import 02-Bind-on-Equip.txt through Groups > Import group. If you also want
+   Crafting Materials, import the materials first and leave
    Move 27 already grouped items? unchecked when importing the BoE group.
-   To set up auctions, you can import 03-TSM-Verkaufsoperationen.txt through
-   Import group, then select the BoE group. Under Operations > Auctioning Operations,
-   use Override Parent Operations and Add More Operations to assign
-   Forever BoE - Sell. If #Default is listed, remove it from the group.
-
-Update an existing flat BoE group used with Crafting Materials
-
-1. Paste the entire contents of BoE-Structure-Update.txt through
-   /tsm > Groups > Import group > Import String. In Import Summary, enable
-   Move N already grouped items? if it appears, then click Import.
-   This moves the 4,367 included item IDs from their previous groups.
-   The 27 shared IDs are reserved for Crafting Materials.
-2. In the group tree on the left, expand the newly imported group at the top level.
-   If WoW Forever - Bind on Equip already exists at that level, TSM adds a number
-   to the new import.
-   Left-drag each of its seven immediate subgroups onto the name of your existing
-   WoW Forever - Bind on Equip group. If you used the previous full import,
-   this group is under WoW Forever.
-3. Select the existing BoE group. Under Operations > Auctioning Operations,
-   check for your preferred operation, such as Forever BoE - Sell. The moved
-   subgroups inherit this operation from their destination group.
-
-Already imported the old group
-
-If you already imported WoW Forever - BoE Structure Update, use it as the source
-in step 2. If you have no existing WoW Forever - Bind on Equip group, select the
-imported group, click the Rename this group pencil, enter WoW Forever - Bind on Equip,
-and press Enter. Assign Forever BoE - Sell under Operations > Auctioning Operations
-if needed.
-
-If you only use the flat BoE group with all 4,394 IDs, you can use
-02-Bind-on-Equip.txt in step 1. In step 2, drag the new categories from
-the additional imported group onto your existing group.
+2. Import 03-TSM-Verkaufsoperationen.txt through Groups > Import group
+   and leave Include operations? enabled.
+3. Select WoW Forever - Bind on Equip. Under Operations > Auctioning Operations,
+   enable Override Parent Operations. Remove #Default if needed, then use
+   Add More Operations to assign Forever BoE - Sell.

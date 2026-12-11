@@ -73,7 +73,7 @@
         <article class="card" data-copy-import>
           <p class="index-label">4,394 item IDs</p>
           <h3>Bind on Equip</h3>
-          <p>Weapons by type and armor by material and slot, plus accessories, bags, relics, cosmetics, and fishing poles. <a class="text-link" href="#boe-update">Update an existing group</a></p>
+          <p>Weapons by type and armor by material and slot, plus accessories, bags, relics, cosmetics, and fishing poles.</p>
           <div class="actions">
             <button class="button secondary" type="button" aria-label="Copy import string for Bind on Equip" hidden>Copy import string</button>
             <a class="text-link" href="../downloads/02-Bind-on-Equip.txt" aria-label="Download TXT for Bind on Equip" download>Download TXT</a>
@@ -95,7 +95,7 @@
         <h3>Individual Auctioning operations</h3>
         <a href="../downloads/03-TSM-Verkaufsoperationen.txt" download>Operations for materials and BoEs</a>
         <a href="../downloads/05-TSM-Verkaufsoperation-Uebrige-Items.txt" download>Operation for other items</a>
-        <a href="#auctioning">Auctioning settings and update</a>
+        <a href="#auctioning">Auctioning settings</a>
         <a href="#crafting">Set up Crafting operations</a>
       </div>
     </section>
@@ -126,21 +126,6 @@
               <li>Other Items <strong>Forever Other Items - Sell</strong></li>
             </ul>
           </details>
-          <div class="boe-update" id="boe-update">
-            <h3>Update an existing BoE group</h3>
-            <p>The permanent group name is <strong>WoW Forever - Bind on Equip</strong>. Use this import to add subgroups to the original flat group if you also use <strong>Crafting Materials</strong>.</p>
-            <ol>
-              <li>Import the TXT file for existing profiles through <strong>Groups → Import group</strong>. In <strong>Import Summary</strong>, enable <strong>Move N already grouped items?</strong> if it appears, then click <strong>Import</strong>.</li>
-              <li>Expand the newly imported group at the top level. If a group with the same name already exists at that level, TSM adds a number to the new import. Drag its seven categories onto your existing <strong>WoW Forever - Bind on Equip</strong> group. In the full profile, this group is under <strong>WoW Forever</strong>.</li>
-              <li>Under <strong>Operations → Auctioning Operations</strong>, check that <strong>Forever BoE - Sell</strong> is assigned to the existing parent group. The subgroups inherit its Auctioning operation.</li>
-            </ol>
-            <p>If you already imported the older <strong>WoW Forever - BoE Structure Update</strong> group, drag its categories onto your existing BoE group. If you have no existing BoE group, use <strong>Rename this group</strong> to name the imported group <strong>WoW Forever - Bind on Equip</strong>.</p>
-            <p>The file for existing profiles contains 4,367 IDs. The 27 overlapping IDs stay in <strong>Crafting Materials</strong>.</p>
-            <div class="actions">
-              <a class="button secondary" href="../downloads/BoE-Structure-Update.txt" download>Bind on Equip for existing profiles</a>
-              <a class="text-link" href="../downloads/TSM-BoE-Guide-DE-EN.txt" download>Download the BoE guide</a>
-            </div>
-          </div>
           <p><a class="text-link" href="../downloads/TSM-Quick-Start.txt" download>Download the quick start guide</a></p>
         </div>
       </section>
@@ -150,7 +135,6 @@
       <div>
         <h2 id="auctioning-title">Auctioning operations</h2>
         <p>All three rules use <strong>Post at Minimum Price</strong>. When the cheapest auction is below your floor, the <strong>Post Scan</strong> offers to post at your minimum price.</p>
-        <p><a class="button secondary" href="../downloads/07-TSM-Operations-Update.txt" download>Update all five operations</a></p>
       </div>
       <div>
         <ul class="operation-map">
@@ -159,21 +143,13 @@
           <li><strong>Forever Other Items - Sell</strong> Minimum price 35% of the reference price</li>
         </ul>
         <p class="market-note">The rules use <code>DBMarket</code> for your own Auction House market, with <code>DBMinBuyout</code> from the latest AuctionDB price snapshot as a fallback. The minimum also has a floor of 110% of the vendor sell price or 1 copper, whichever is higher. TSM needs one of the two AuctionDB prices.</p>
-        <details>
-          <summary>Update existing operations</summary>
-          <ol>
-            <li>Import <strong>07-TSM-Operations-Update.txt</strong> through <strong>Groups → Import group</strong>.</li>
-            <li>In <strong>Import Summary</strong>, enable <strong>Include operations?</strong> and <strong>Replace N existing operations?</strong> if TSM displays the second option. Then click <strong>Import</strong>.</li>
-            <li>TSM updates the settings under the existing operation names and creates an empty import group. Your current group assignments still apply. You can adjust the defaults in the <strong>Operations</strong> tab.</li>
-          </ol>
-        </details>
       </div>
     </section>
 
     <section id="crafting" class="shell section guide" aria-labelledby="crafting-title">
       <div>
         <h2 id="crafting-title">Crafting operations</h2>
-        <p>Use <strong>Restock Groups</strong> to queue eligible recipes based on your inventory, crafting costs, and available Auction House prices.</p>
+        <p>The full import assigns the Crafting operations. Use <strong>Restock Groups</strong> to queue eligible recipes based on your inventory, crafting costs, and available Auction House prices.</p>
         <p><a class="button secondary" href="../downloads/06-TSM-Crafting-Operations.txt" download>Download Crafting operations</a></p>
       </div>
       <div>
@@ -183,26 +159,15 @@
         </ul>
         <p>Estimated proceeds use 90% of <code>DBMarket</code>, with 90% of <code>DBMinBuyout</code> as a fallback. TSM needs a known recipe and valid price and cost data.</p>
         <details>
-          <summary>Add to an existing profile</summary>
+          <summary>Assign Crafting operations individually</summary>
+          <p>If you choose separate group and operation files, assign the Crafting rules here.</p>
           <ol>
             <li>Import <strong>06-TSM-Crafting-Operations.txt</strong> through <strong>Groups → Import group</strong> with <strong>Include operations?</strong> enabled. TSM creates an empty group to import the operations.</li>
             <li>Select the target group, open <strong>Operations → Crafting Operations</strong>, and enable <strong>Override Parent Operations</strong>. Remove <strong>#Default</strong> if needed and choose the new rule under <strong>Add More Operations</strong>.</li>
-            <li>Assign <strong>Forever Crafting - Gear</strong> to <strong>WoW Forever</strong>. If you imported the groups separately, assign it to <strong>WoW Forever - Bind on Equip</strong> and <strong>WoW Forever - Other Items</strong>.</li>
+            <li>Assign <strong>Forever Crafting - Gear</strong> to <strong>WoW Forever - Bind on Equip</strong> and <strong>WoW Forever - Other Items</strong>.</li>
             <li>Assign <strong>Forever Crafting - Consumables and Materials</strong> to <strong>WoW Forever - Crafting Materials</strong> and <strong>WoW Forever - Other Items → Consumables</strong>.</li>
           </ol>
         </details>
-      </div>
-    </section>
-
-    <section class="shell section update" aria-labelledby="update-title">
-      <div>
-        <p class="eyebrow"><time datetime="2026-12-10">December 10, 2026</time></p>
-        <h2 id="update-title">398 additions</h2>
-        <p>Two BoEs, 396 other items, and no new crafting materials. Use the update import for an existing profile. The full import already includes these items.</p>
-      </div>
-      <div class="actions">
-        <a class="button secondary" href="../downloads/Nur-Ergaenzungen-2026-12-10.txt" download>Download the update import</a>
-        <a class="text-link" href="../downloads/Changes-2026-12-10.txt" download>Download the changelog</a>
       </div>
     </section>
 

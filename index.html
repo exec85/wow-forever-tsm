@@ -73,7 +73,7 @@
         <article class="card" data-copy-import>
           <p class="index-label">4.394 Item-IDs</p>
           <h3>Bind on Equip</h3>
-          <p>Waffen nach Waffentyp, Rüstung nach Material und Slot. Dazu Accessoires, Taschen, Relikte, Kosmetik und Angelruten. <a class="text-link" href="#boe-update">Vorhandene Gruppe umstellen</a></p>
+          <p>Waffen nach Waffentyp, Rüstung nach Material und Slot. Dazu Accessoires, Taschen, Relikte, Kosmetik und Angelruten.</p>
           <div class="actions">
             <button class="button secondary" type="button" aria-label="String kopieren für Bind on Equip" hidden>String kopieren</button>
             <a class="text-link" href="./downloads/02-Bind-on-Equip.txt" aria-label="Bind on Equip als TXT herunterladen" download>TXT herunterladen</a>
@@ -95,7 +95,7 @@
         <h3>Verkaufsoperationen einzeln</h3>
         <a href="./downloads/03-TSM-Verkaufsoperationen.txt" download>Materialien und BoEs als TXT</a>
         <a href="./downloads/05-TSM-Verkaufsoperation-Uebrige-Items.txt" download>Verkaufsoperation für weitere Items als TXT</a>
-        <a href="#auctioning">Verkaufsregeln und Update</a>
+        <a href="#auctioning">Verkaufsregeln</a>
         <a href="#crafting">Crafting-Operationen einrichten</a>
       </div>
     </section>
@@ -126,21 +126,6 @@
               <li>Other Items <strong>Forever Other Items - Sell</strong></li>
             </ul>
           </details>
-          <div class="boe-update" id="boe-update">
-            <h3>Vorhandene BoE-Gruppe umstellen</h3>
-            <p>Der feste Gruppenname lautet <strong>WoW Forever - Bind on Equip</strong>. Verwende diesen Import, wenn du die bisherige flache Gruppe zusammen mit <strong>Crafting Materials</strong> auf die Untergruppen umstellen möchtest.</p>
-            <ol>
-              <li>Importiere die TXT-Datei für bestehende Profile über <strong>Groups → Import group</strong>. Aktiviere in <strong>Import Summary</strong> die Option <strong>Move N already grouped items?</strong>, falls TSM sie anzeigt, und klicke <strong>Import</strong>.</li>
-              <li>Klappe oben im Gruppenbaum die neu importierte Gruppe auf. Wenn dort schon eine gleichnamige Gruppe liegt, hängt TSM an den neuen Import eine Zahl an. Ziehe die sieben Kategorien daraus auf deine bisherige Gruppe <strong>WoW Forever - Bind on Equip</strong>. Im Vollprofil liegt diese unter <strong>WoW Forever</strong>.</li>
-              <li>Prüfe unter <strong>Operations → Auctioning Operations</strong>, ob <strong>Forever BoE - Sell</strong> an der bisherigen Hauptgruppe hängt. Die Untergruppen erben deren Verkaufsoperation.</li>
-            </ol>
-            <p>Wenn du die frühere Gruppe <strong>WoW Forever - BoE Structure Update</strong> bereits importiert hast, kannst du ihre Kategorien direkt auf deine bisherige BoE-Gruppe ziehen. Falls diese fehlt, benenne die importierte Gruppe über <strong>Rename this group</strong> in <strong>WoW Forever - Bind on Equip</strong> um.</p>
-            <p>Die Datei für bestehende Profile enthält 4.367 IDs. Die 27 Überschneidungen bleiben bei <strong>Crafting Materials</strong>.</p>
-            <div class="actions">
-              <a class="button secondary" href="./downloads/BoE-Structure-Update.txt" download>Bind on Equip für bestehende Profile</a>
-              <a class="text-link" href="./downloads/TSM-BoE-Guide-DE-EN.txt" download>BoE-Anleitung herunterladen</a>
-            </div>
-          </div>
           <p><a class="text-link" href="./downloads/TSM-Kurzanleitung.txt" download>Kurzanleitung herunterladen</a></p>
         </div>
       </section>
@@ -150,7 +135,6 @@
       <div>
         <h2 id="auctioning-title">Verkaufsoperationen</h2>
         <p>Alle drei Regeln verwenden <strong>Post at Minimum Price</strong>. Liegt das günstigste Angebot unter deiner Untergrenze, schlägt TSM beim <strong>Post Scan</strong> deinen Mindestpreis vor.</p>
-        <p><a class="button secondary" href="./downloads/07-TSM-Operations-Update.txt" download>Alle fünf Operationen aktualisieren</a></p>
       </div>
       <div>
         <ul class="operation-map">
@@ -159,21 +143,13 @@
           <li><strong>Forever Other Items - Sell</strong> Mindestpreis 35&nbsp;% des Referenzpreises</li>
         </ul>
         <p class="market-note">Die Regeln verwenden <code>DBMarket</code> für den eigenen Auktionshausmarkt. Fehlt der Wert, gilt <code>DBMinBuyout</code> aus der letzten AuctionDB-Preisaufnahme. Die Untergrenze beträgt mindestens 110&nbsp;% des Händlerverkaufswerts und mindestens 1 Kupfer. TSM braucht eine der beiden AuctionDB-Quellen.</p>
-        <details>
-          <summary>Vorhandene Operationen aktualisieren</summary>
-          <ol>
-            <li>Importiere <strong>07-TSM-Operations-Update.txt</strong> über <strong>Groups → Import group</strong>.</li>
-            <li>Aktiviere in <strong>Import Summary</strong> sowohl <strong>Include operations?</strong> als auch <strong>Replace N existing operations?</strong>, falls TSM die zweite Option anzeigt. Klicke dann auf <strong>Import</strong>.</li>
-            <li>TSM aktualisiert die Einstellungen der vorhandenen Operationen unter denselben Namen und legt eine leere Importgruppe an. Deine bisherigen Gruppenzuweisungen bleiben gültig. Eigene Einstellungen kannst du danach im Reiter <strong>Operations</strong> anpassen.</li>
-          </ol>
-        </details>
       </div>
     </section>
 
     <section id="crafting" class="shell section guide" aria-labelledby="crafting-title">
       <div>
         <h2 id="crafting-title">Crafting-Operationen</h2>
-        <p>TSM schlägt über <strong>Restock Groups</strong> passende Rezepte vor. Die Regeln berücksichtigen deinen Bestand, Herstellkosten und verfügbare Auktionshauspreise.</p>
+        <p>Im Vollimport sind die Crafting-Operationen bereits zugewiesen. TSM schlägt über <strong>Restock Groups</strong> passende Rezepte vor. Die Regeln berücksichtigen deinen Bestand, Herstellkosten und verfügbare Auktionshauspreise.</p>
         <p><a class="button secondary" href="./downloads/06-TSM-Crafting-Operations.txt" download>Crafting-Operationen als TXT</a></p>
       </div>
       <div>
@@ -183,26 +159,15 @@
         </ul>
         <p>Als geschätzter Verkaufserlös zählen 90&nbsp;% von <code>DBMarket</code>, ersatzweise 90&nbsp;% von <code>DBMinBuyout</code>. TSM braucht ein bekanntes Rezept und gültige Preis- und Kostendaten.</p>
         <details>
-          <summary>In ein bestehendes Profil übernehmen</summary>
+          <summary>Crafting-Operationen einzeln zuweisen</summary>
+          <p>Wenn du die Gruppen und Operationen einzeln importierst, kannst du die Crafting-Regeln hier zuweisen.</p>
           <ol>
             <li>Importiere <strong>06-TSM-Crafting-Operations.txt</strong> über <strong>Groups → Import group</strong> mit <strong>Include operations?</strong>. TSM legt dabei eine leere Importgruppe für die Operationen an.</li>
             <li>Wähle die jeweilige Gruppe. Aktiviere unter <strong>Operations → Crafting Operations</strong> die Option <strong>Override Parent Operations</strong>. Entferne bei Bedarf <strong>#Default</strong> und wähle die neue Regel über <strong>Add More Operations</strong>.</li>
-            <li>Weise <strong>Forever Crafting - Gear</strong> an <strong>WoW Forever</strong> zu. Bei separat importierten Gruppen ist das Ziel <strong>WoW Forever - Bind on Equip</strong> und <strong>WoW Forever - Other Items</strong>.</li>
+            <li>Weise <strong>Forever Crafting - Gear</strong> an <strong>WoW Forever - Bind on Equip</strong> und <strong>WoW Forever - Other Items</strong> zu.</li>
             <li>Weise <strong>Forever Crafting - Consumables and Materials</strong> an <strong>WoW Forever - Crafting Materials</strong> und <strong>WoW Forever - Other Items → Consumables</strong> zu.</li>
           </ol>
         </details>
-      </div>
-    </section>
-
-    <section class="shell section update" aria-labelledby="update-title">
-      <div>
-        <p class="eyebrow"><time datetime="2026-12-10">10. Dezember 2026</time></p>
-        <h2 id="update-title">398 Ergänzungen</h2>
-        <p>Zwei BoEs, 396 weitere Items und keine neuen Handwerksmaterialien. Für ein bestehendes Profil kannst du diese Ergänzungen einzeln übernehmen. Im Vollimport sind sie bereits enthalten.</p>
-      </div>
-      <div class="actions">
-        <a class="button secondary" href="./downloads/Nur-Ergaenzungen-2026-12-10.txt" download>Ergänzungsimport als TXT</a>
-        <a class="text-link" href="./downloads/Aenderungen-2026-12-10.txt" download>Änderungsliste herunterladen</a>
       </div>
     </section>
 

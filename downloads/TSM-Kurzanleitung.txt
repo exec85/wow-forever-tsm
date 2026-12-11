@@ -1,47 +1,49 @@
-WoW Forever TSM-Profil | Stand 10. Dezember 2026
+WoW Forever TSM-Profil | Einrichtung
+
+Vollimport
 
 1. Im Spiel /tsm eingeben. Unter Settings > General > Profiles mit Create new profile
    ein neues Profil anlegen. Gib einen Namen ein und bestätige mit Enter.
 2. Unter Groups oben links auf Import group klicken. Die TXT-Datei
    00-WoW-Forever-TSM-Komplett.txt öffnen und den gesamten Inhalt in Import String einfügen.
 3. Import Summary öffnen, Include operations? aktiviert lassen und Import klicken.
-   Unter WoW Forever liegen die drei Gruppen mit zugewiesenen Verkaufs- und Crafting-Operationen.
+   Unter WoW Forever findest du die drei Gruppen mit zugewiesenen Verkaufs- und
+   Crafting-Operationen.
 
-Der Vollimport enthält 20.747 verschiedene Item-IDs. Bei 27 Überschneidungen haben Handwerksmaterialien Vorrang.
-Die BoE-Gruppe enthält sieben Hauptkategorien nach Itemtyp. Wenn du bereits die flache
-BoE-Gruppe verwendest, findest du die Umstellung in TSM-BoE-Guide-DE-EN.txt.
-Die getrennten Dateien sind für eine manuelle Einrichtung oder einzelne Gruppen gedacht.
-Dateien 01, 02 und 04 enthalten die Gruppen. Dateien 03 und 05 enthalten die Verkaufsoperationen.
-Der Ergänzungsimport und die Änderungsliste sind für ältere Profile gedacht.
+Einzelne Gruppen und Operationen
 
-Verkaufsoperationen aktualisieren
+Dateien 01, 02 und 04 enthalten die Gruppen. Wenn du alle drei Gruppen einzeln
+importierst, nutze die Reihenfolge 01 > 02 > 04 und lass beim BoE-Import
+Move 27 already grouped items? deaktiviert. So bleiben die 27 gemeinsamen IDs
+in Crafting Materials. Dateien 03 und 05 enthalten die Verkaufsoperationen.
+Datei 06 enthält die Crafting-Operationen. Importiere die gewünschten Regeln über
+Groups > Import group und lass Include operations? aktiviert.
 
-Für ein bestehendes Profil importiere 07-TSM-Operations-Update.txt über Groups > Import group.
-Aktiviere Include operations? und bei vorhandenen Operationen Replace N existing operations?.
-Der Import ersetzt die Einstellungen aller fünf gleichnamigen Operationen. Die bestehenden
-Gruppenzuweisungen bleiben gültig. TSM legt eine leere Importgruppe für die Operationen an.
+Wähle die Zielgruppe im Gruppenbaum. Aktiviere im Reiter Operations unter Auctioning
+Operations oder Crafting Operations die Option Override Parent Operations.
+Entferne bei Bedarf #Default aus der jeweiligen Liste und weise die Regel
+über Add More Operations zu.
 
-Der Mindestpreis beträgt 35 % für Materialien und Other Items, 45 % für BoEs. Die Preisquelle
-ist DBMarket, ersatzweise DBMinBuyout aus der letzten AuctionDB-Preisaufnahme. Der Preis liegt
-mindestens bei 110 % des Händlerverkaufswerts und mindestens bei 1 Kupfer. Liegt das günstigste
-Angebot darunter, schlägt der Post Scan den Mindestpreis vor (Post at Minimum Price).
+Verkaufsoperationen
+
+- Forever Materials - Sell für WoW Forever - Crafting Materials, Mindestpreis 35 %.
+- Forever BoE - Sell für WoW Forever - Bind on Equip, Mindestpreis 45 %.
+- Forever Other Items - Sell für WoW Forever - Other Items, Mindestpreis 35 %.
+
+Referenz ist DBMarket, ersatzweise DBMinBuyout aus der letzten AuctionDB-Preisaufnahme.
+Die Untergrenze beträgt mindestens 110 % des Händlerverkaufswerts und mindestens
+1 Kupfer. Liegt das günstigste Angebot darunter, schlägt TSM beim Post Scan
+den Mindestpreis vor (Post at Minimum Price).
 
 Crafting-Operationen
 
-Im Vollimport sind die Crafting-Operationen bereits zugewiesen. Öffne dein Berufsfenster
-und wähle über Restock Groups die Gruppen, für die du passende Rezepte in die Warteschlange übernehmen möchtest.
-
-Hast du das Profil bereits eingerichtet, importiere nur 06-TSM-Crafting-Operations.txt
-über Groups > Import group mit Include operations?. TSM legt eine leere Importgruppe an.
-Wähle die jeweilige Zielgruppe. Aktiviere unter Operations > Crafting Operations
-Override Parent Operations, entferne bei Bedarf #Default und nutze Add More Operations.
-
-- Forever Crafting - Gear an WoW Forever zuweisen. Bei separat importierten
-  Gruppen an WoW Forever - Bind on Equip und WoW Forever - Other Items zuweisen.
+- Forever Crafting - Gear an WoW Forever zuweisen. Bei separat importierten Gruppen
+  an WoW Forever - Bind on Equip und WoW Forever - Other Items zuweisen.
   Zielbestand 1, Mindestgewinn max(20% crafting, 50s).
 - Forever Crafting - Consumables and Materials an WoW Forever - Crafting Materials
   und WoW Forever - Other Items > Consumables zuweisen.
   Zielbestand 10, Mindestgewinn max(15% crafting, 10s).
 
-Die Regeln gelten für Gegenstände, die du selbst herstellen kannst.
-Als geschätzter Verkaufserlös zählen 90 % von DBMarket, ersatzweise 90 % von DBMinBuyout.
+Öffne dein Berufsfenster und wähle über Restock Groups die Gruppen, für die du passende
+Rezepte in die Warteschlange übernehmen möchtest. Als geschätzter Verkaufserlös zählen
+90 % von DBMarket, ersatzweise 90 % von DBMinBuyout.

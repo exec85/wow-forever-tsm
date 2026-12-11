@@ -77,7 +77,7 @@ p { margin: .75rem 0 0; }
 .section { padding-block: clamp(2.7rem, 6.8vw, 4.8rem); }
 .section p, details li { color: var(--muted); }
 .section .eyebrow, .section .index-label { color: var(--gold); }
-.feature, .update, .support-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem 2.5rem; }
+.feature, .support-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem 2.5rem; }
 .feature { margin-top: 1.5rem; padding: clamp(1.2rem, 4vw, 2rem); border: 1px solid #8a7353; background: linear-gradient(118deg, #342c20, #222622 68%); border-radius: .6rem; }
 .feature .actions { flex-shrink: 0; }
 .bundle { margin-block: .85rem 1.15rem; }
@@ -104,15 +104,9 @@ details ol { padding-left: 1.45rem; }
 details li + li { margin-top: .5rem; }
 .operation-map { list-style: none; margin-block: 0; padding-left: 0; }
 .operation-map li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem .75rem; padding: .5rem .75rem; background: var(--deep); border-radius: .2rem; }
-.boe-update { margin-top: 1.65rem; padding-top: 1.35rem; border-top: 1px solid #4d5958; scroll-margin-top: 1.5rem; }
-.boe-update ol { padding-left: 1.45rem; }
-.boe-update li + li { margin-top: .55rem; }
-.boe-update .actions { margin-top: .9rem; }
 strong { color: var(--text); }
 code { padding: .11em .3em; border-radius: .16em; background: var(--deep); color: var(--gold); font-size: .92em; }
 .market-note { margin-top: 1.25rem; }
-.update .actions { flex-shrink: 0; }
-.update p:not(.eyebrow) { max-width: 36rem; }
 .support { background: #26251f; border-block: 1px solid #514534; }
 .support-inner { padding-block: clamp(1.9rem, 5vw, 3rem); }
 .support-inner h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
@@ -123,9 +117,6 @@ code { padding: .11em .3em; border-radius: .16em; background: var(--deep); color
 .copy-status { color: var(--gold); }
 .copy-status:not(:empty) { display: block; margin-top: .55rem; }
 
-@media (max-width: 58rem) {
-  .update { align-items: flex-start; flex-direction: column; }
-}
 @media (max-width: 47rem) {
   .feature, .support-inner { align-items: flex-start; flex-direction: column; }
   .group-grid, .guide { grid-template-columns: 1fr; }

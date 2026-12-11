@@ -1,48 +1,48 @@
-WoW Forever TSM Profile | December 10, 2026
+WoW Forever TSM Profile | Setup
+
+Full import
 
 1. Enter /tsm in game. Go to Settings > General > Profiles and select Create new profile.
    Enter a name and press Enter.
 2. In Groups, click Import group above the group tree. Open
    00-WoW-Forever-TSM-Komplett.txt and paste its entire contents into Import String.
 3. Open Import Summary, keep Include operations? selected, and click Import.
-   The three groups and their assigned Auctioning and Crafting operations appear under WoW Forever.
+   Your three groups and their assigned Auctioning and Crafting operations appear
+   under WoW Forever.
 
-The full import contains 20,747 unique item IDs. Crafting Materials takes priority
-for the 27 IDs included in both the standalone materials and Bind on Equip files.
-The BoE group has seven main categories organized by item type. If you already use the flat
-BoE group, see TSM-BoE-Guide-DE-EN.txt for migration steps.
-Use the separate files to set up individual groups or to assign operations manually.
-Files 01, 02, and 04 contain groups. Files 03 and 05 contain the Auctioning operations.
-The supplemental import and change list are intended for older profiles.
+Individual groups and operations
 
-Update Auctioning operations
+Files 01, 02, and 04 contain the groups. When importing all three separately,
+use the order 01 > 02 > 04 and leave Move 27 already grouped items? unchecked
+when importing BoEs. The shared IDs stay in Crafting Materials. Files 03 and 05
+contain the Auctioning operations. File 06 contains the Crafting operations.
+Import the operations you want through Groups > Import group and leave
+Include operations? enabled.
 
-For an existing profile, import 07-TSM-Operations-Update.txt through Groups > Import group.
-Enable Include operations? and, if operations already exist, Replace N existing operations?.
-This replaces the settings of all five operations under their existing names. Your group
-assignments still apply. TSM creates an empty group to import the operations.
+Select the target group in the group tree. In the Operations tab, enable
+Override Parent Operations within Auctioning Operations or Crafting Operations.
+Remove #Default from the relevant list if needed, then select the rule under
+Add More Operations.
 
-The minimum is 35% for materials and Other Items, and 45% for BoEs. The rules use DBMarket,
-with DBMinBuyout from the latest AuctionDB price snapshot as a fallback. The minimum is at least
-110% of the vendor sell price and at least 1 copper. When the cheapest auction is below that
-price, the Post Scan offers to post at the minimum (Post at Minimum Price).
+Auctioning operations
+
+- Forever Materials - Sell for WoW Forever - Crafting Materials, minimum price 35%.
+- Forever BoE - Sell for WoW Forever - Bind on Equip, minimum price 45%.
+- Forever Other Items - Sell for WoW Forever - Other Items, minimum price 35%.
+
+The reference is DBMarket, with DBMinBuyout from the latest AuctionDB price snapshot
+as a fallback. The minimum is at least 110% of the vendor sell price and at least
+1 copper. When the cheapest auction is below that price, the Post Scan offers to post
+at the minimum (Post at Minimum Price).
 
 Crafting operations
 
-The full import includes the assigned Crafting operations. Open a profession window and use
-Restock Groups to choose groups and queue eligible recipes.
-
-For an existing profile, import 06-TSM-Crafting-Operations.txt through Groups > Import group
-with Include operations? enabled. TSM creates an empty group to import the operations.
-Select the target group and enable Override Parent Operations under Operations > Crafting Operations.
-Remove #Default if needed and use Add More Operations.
-
-- Assign Forever Crafting - Gear to WoW Forever. If you imported groups separately, assign it
-  to WoW Forever - Bind on Equip and WoW Forever - Other Items.
+- Assign Forever Crafting - Gear to WoW Forever. If you imported groups separately,
+  assign it to WoW Forever - Bind on Equip and WoW Forever - Other Items.
   Target stock 1, minimum profit max(20% crafting, 50s).
 - Assign Forever Crafting - Consumables and Materials to WoW Forever - Crafting Materials
   and WoW Forever - Other Items > Consumables.
   Target stock 10, minimum profit max(15% crafting, 10s).
 
-The rules apply to items you can craft. Estimated proceeds use 90% of DBMarket,
-with 90% of DBMinBuyout as a fallback.
+Open a profession window and use Restock Groups to choose groups and queue eligible
+recipes. Estimated proceeds use 90% of DBMarket, with 90% of DBMinBuyout as a fallback.
