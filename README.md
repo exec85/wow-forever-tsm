@@ -8,6 +8,8 @@ Das kostenlose TSM-Profil für WoW Forever umfasst einen Komplettimport, einzeln
 
 Die BoE-Gruppe heißt in allen Importen `WoW Forever - Bind on Equip`. Für die Umstellung einer bereits eingerichteten flachen Gruppe gibt es den [BoE-Import für bestehende Profile](downloads/BoE-Structure-Update.txt) und eine [Anleitung auf Deutsch und Englisch](downloads/TSM-BoE-Guide-DE-EN.txt).
 
+Das [Update für bestehende Operationen](downloads/07-TSM-Operations-Update.txt) enthält alle fünf aktuellen Preisregeln. Importiere es mit **Include operations?** und **Replace N existing operations?**, um die bisherigen Einstellungen unter denselben Namen zu ersetzen.
+
 ### Auf GitHub Pages veröffentlichen
 
 1. Entpacke das GitHub-Pages-ZIP. Erstelle ein **öffentliches Repository** namens `wow-forever-tsm`. Aktiviere **Add a README file**, damit GitHub den Branch `main` anlegt.
@@ -22,6 +24,8 @@ Für eine lokale Vorschau öffne `index.html` oder `en/index.html` im Browser. A
 The free WoW Forever TSM profile includes a full import, individual group files, three Auctioning operations, two Crafting operations, and the 398 additions from December 10, 2026. Use **DE** or **EN** at the top of the page to switch languages. Both versions use the same TSM imports.
 
 The BoE group is named `WoW Forever - Bind on Equip` in every import. To migrate the original flat group, use the [BoE import for existing profiles](downloads/BoE-Structure-Update.txt) and the [English and German guide](downloads/TSM-BoE-Guide-DE-EN.txt).
+
+The [operations update](downloads/07-TSM-Operations-Update.txt) contains all five current pricing rules. Import it with **Include operations?** and **Replace N existing operations?** to replace the settings under the same operation names.
 
 ### Publish on GitHub Pages
 

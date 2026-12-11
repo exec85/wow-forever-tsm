@@ -15,7 +15,17 @@ Use the separate files to set up individual groups or to assign operations manua
 Files 01, 02, and 04 contain groups. Files 03 and 05 contain the Auctioning operations.
 The supplemental import and change list are intended for older profiles.
 
-The pricing formulas use DBMarket or DBRegionMarketAvg as reference prices.
+Update Auctioning operations
+
+For an existing profile, import 07-TSM-Operations-Update.txt through Groups > Import group.
+Enable Include operations? and, if operations already exist, Replace N existing operations?.
+This replaces the settings of all five operations under their existing names. Your group
+assignments still apply. TSM creates an empty group to import the operations.
+
+The minimum is 35% for materials and Other Items, and 45% for BoEs. The rules use DBMarket,
+with DBMinBuyout from the latest AuctionDB price snapshot as a fallback. The minimum is at least
+110% of the vendor sell price and at least 1 copper. When the cheapest auction is below that
+price, the Post Scan offers to post at the minimum (Post at Minimum Price).
 
 Crafting operations
 
@@ -35,4 +45,4 @@ Remove #Default if needed and use Add More Operations.
   Target stock 10, minimum profit max(15% crafting, 10s).
 
 The rules apply to items you can craft. Estimated proceeds use 90% of DBMarket,
-with 90% of DBRegionMarketAvg as a fallback.
+with 90% of DBMinBuyout as a fallback.

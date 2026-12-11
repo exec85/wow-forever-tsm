@@ -95,6 +95,7 @@
         <h3>Verkaufsoperationen einzeln</h3>
         <a href="./downloads/03-TSM-Verkaufsoperationen.txt" download>Materialien und BoEs als TXT</a>
         <a href="./downloads/05-TSM-Verkaufsoperation-Uebrige-Items.txt" download>Verkaufsoperation für weitere Items als TXT</a>
+        <a href="#auctioning">Verkaufsregeln und Update</a>
         <a href="#crafting">Crafting-Operationen einrichten</a>
       </div>
     </section>
@@ -140,11 +141,34 @@
               <a class="text-link" href="./downloads/TSM-BoE-Guide-DE-EN.txt" download>BoE-Anleitung herunterladen</a>
             </div>
           </div>
-          <p class="market-note">Die Preisformeln verwenden <code>DBMarket</code> oder <code>DBRegionMarketAvg</code>. Für den Post Scan braucht TSM für die jeweiligen Items mindestens einen dieser Preise.</p>
           <p><a class="text-link" href="./downloads/TSM-Kurzanleitung.txt" download>Kurzanleitung herunterladen</a></p>
         </div>
       </section>
     </div>
+
+    <section id="auctioning" class="shell section guide" aria-labelledby="auctioning-title">
+      <div>
+        <h2 id="auctioning-title">Verkaufsoperationen</h2>
+        <p>Alle drei Regeln verwenden <strong>Post at Minimum Price</strong>. Liegt das günstigste Angebot unter deiner Untergrenze, schlägt TSM beim <strong>Post Scan</strong> deinen Mindestpreis vor.</p>
+        <p><a class="button secondary" href="./downloads/07-TSM-Operations-Update.txt" download>Alle fünf Operationen aktualisieren</a></p>
+      </div>
+      <div>
+        <ul class="operation-map">
+          <li><strong>Forever Materials - Sell</strong> Mindestpreis 35&nbsp;% des Referenzpreises</li>
+          <li><strong>Forever BoE - Sell</strong> Mindestpreis 45&nbsp;% des Referenzpreises</li>
+          <li><strong>Forever Other Items - Sell</strong> Mindestpreis 35&nbsp;% des Referenzpreises</li>
+        </ul>
+        <p class="market-note">Die Regeln verwenden <code>DBMarket</code> für den eigenen Auktionshausmarkt. Fehlt der Wert, gilt <code>DBMinBuyout</code> aus der letzten AuctionDB-Preisaufnahme. Die Untergrenze beträgt mindestens 110&nbsp;% des Händlerverkaufswerts und mindestens 1 Kupfer. TSM braucht eine der beiden AuctionDB-Quellen.</p>
+        <details>
+          <summary>Vorhandene Operationen aktualisieren</summary>
+          <ol>
+            <li>Importiere <strong>07-TSM-Operations-Update.txt</strong> über <strong>Groups → Import group</strong>.</li>
+            <li>Aktiviere in <strong>Import Summary</strong> sowohl <strong>Include operations?</strong> als auch <strong>Replace N existing operations?</strong>, falls TSM die zweite Option anzeigt. Klicke dann auf <strong>Import</strong>.</li>
+            <li>TSM aktualisiert die Einstellungen der vorhandenen Operationen unter denselben Namen und legt eine leere Importgruppe an. Deine bisherigen Gruppenzuweisungen bleiben gültig. Eigene Einstellungen kannst du danach im Reiter <strong>Operations</strong> anpassen.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
 
     <section id="crafting" class="shell section guide" aria-labelledby="crafting-title">
       <div>
@@ -157,7 +181,7 @@
           <li><strong>Forever Crafting - Gear</strong> Zielbestand 1, Mindestgewinn 20&nbsp;% der Herstellkosten oder 50 Silber, je nachdem, was höher ist.</li>
           <li><strong>Forever Crafting - Consumables and Materials</strong> Zielbestand 10, Mindestgewinn 15&nbsp;% der Herstellkosten oder 10 Silber, je nachdem, was höher ist.</li>
         </ul>
-        <p>Als geschätzter Verkaufserlös zählen 90&nbsp;% von <code>DBMarket</code>, ersatzweise 90&nbsp;% von <code>DBRegionMarketAvg</code>. TSM braucht ein bekanntes Rezept und gültige Preis- und Kostendaten.</p>
+        <p>Als geschätzter Verkaufserlös zählen 90&nbsp;% von <code>DBMarket</code>, ersatzweise 90&nbsp;% von <code>DBMinBuyout</code>. TSM braucht ein bekanntes Rezept und gültige Preis- und Kostendaten.</p>
         <details>
           <summary>In ein bestehendes Profil übernehmen</summary>
           <ol>

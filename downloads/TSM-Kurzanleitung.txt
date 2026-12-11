@@ -14,7 +14,17 @@ Die getrennten Dateien sind für eine manuelle Einrichtung oder einzelne Gruppen
 Dateien 01, 02 und 04 enthalten die Gruppen. Dateien 03 und 05 enthalten die Verkaufsoperationen.
 Der Ergänzungsimport und die Änderungsliste sind für ältere Profile gedacht.
 
-Die Preisformeln verwenden DBMarket oder DBRegionMarketAvg als Referenz.
+Verkaufsoperationen aktualisieren
+
+Für ein bestehendes Profil importiere 07-TSM-Operations-Update.txt über Groups > Import group.
+Aktiviere Include operations? und bei vorhandenen Operationen Replace N existing operations?.
+Der Import ersetzt die Einstellungen aller fünf gleichnamigen Operationen. Die bestehenden
+Gruppenzuweisungen bleiben gültig. TSM legt eine leere Importgruppe für die Operationen an.
+
+Der Mindestpreis beträgt 35 % für Materialien und Other Items, 45 % für BoEs. Die Preisquelle
+ist DBMarket, ersatzweise DBMinBuyout aus der letzten AuctionDB-Preisaufnahme. Der Preis liegt
+mindestens bei 110 % des Händlerverkaufswerts und mindestens bei 1 Kupfer. Liegt das günstigste
+Angebot darunter, schlägt der Post Scan den Mindestpreis vor (Post at Minimum Price).
 
 Crafting-Operationen
 
@@ -34,4 +44,4 @@ Override Parent Operations, entferne bei Bedarf #Default und nutze Add More Oper
   Zielbestand 10, Mindestgewinn max(15% crafting, 10s).
 
 Die Regeln gelten für Gegenstände, die du selbst herstellen kannst.
-Als geschätzter Verkaufserlös zählen 90 % von DBMarket, ersatzweise 90 % von DBRegionMarketAvg.
+Als geschätzter Verkaufserlös zählen 90 % von DBMarket, ersatzweise 90 % von DBMinBuyout.
