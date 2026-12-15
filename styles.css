@@ -107,6 +107,26 @@ details li + li { margin-top: .5rem; }
 strong { color: var(--text); }
 code { padding: .11em .3em; border-radius: .16em; background: var(--deep); color: var(--gold); font-size: .92em; }
 .market-note { margin-top: 1.25rem; }
+.history { border-top: 1px solid var(--line); }
+.history h2 { font-size: clamp(1.95rem, 3.65vw, 3rem); }
+.releases { min-width: 0; overflow-wrap: anywhere; }
+.releases details { margin: 0; padding: 0 0 0 1.6rem; border: 0; position: relative; }
+.releases details::before { content: ""; position: absolute; top: .7rem; left: .32rem; bottom: -.7rem; border-left: 1px solid #6c604c; }
+.releases details:last-child::before { display: none; }
+.releases summary { display: grid; grid-template-columns: 1fr auto; gap: .26rem .85rem; padding: 0 0 1.6rem; list-style: none; }
+.releases summary::-webkit-details-marker { display: none; }
+.releases summary::before { content: ""; position: absolute; left: 0; top: .4rem; width: .68rem; height: .68rem; transform: rotate(45deg); background: var(--background); border: 1px solid var(--gold); }
+.releases summary::after { content: ""; grid-area: 2 / 2; width: .6rem; height: .6rem; margin: .45rem .25rem 0 0; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); }
+.releases [open] summary::before { background: var(--gold); box-shadow: inset 0 0 0 2px var(--background); }
+.releases [open] summary::after { transform: rotate(225deg); margin-top: .75rem; }
+.releases [open] summary { padding-bottom: .85rem; }
+.releases time { grid-column: 1 / -1; font-size: .875rem; }
+.releases summary span { color: var(--text); font: 500 1.45rem/1.26 var(--display); }
+.releases summary:hover span { color: var(--gold); }
+.releases ul { padding-left: 1.15rem; margin: 0; }
+.releases li::marker { color: var(--gold); }
+.releases p { margin: 0; padding: 1rem 0 2rem; }
+.releases details:last-child p { padding-bottom: 0; }
 .support { background: #26251f; border-block: 1px solid #514534; }
 .support-inner { padding-block: clamp(1.9rem, 5vw, 3rem); }
 .support-inner h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
@@ -125,7 +145,7 @@ code { padding: .11em .3em; border-radius: .16em; background: var(--deep); color
   .stats div { padding-inline: .65rem; }
   .stats dd { font-size: 1.35rem; }
 }
-@media (max-width: 42rem) {
+@media (max-width: 51rem) {
   .top-inner { grid-template-columns: 1fr auto; padding-block: .75rem; }
   .section-nav { grid-column: 1 / -1; grid-row: 2; }
   .language-switch { grid-column: 2; grid-row: 1; }

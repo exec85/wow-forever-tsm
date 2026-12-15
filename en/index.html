@@ -17,6 +17,7 @@
       <nav class="section-nav" aria-label="Main navigation">
         <a href="#downloads">Downloads</a>
         <a href="#setup">Setup</a>
+        <a href="#changelog">Changelog</a>
         <a href="#support">Support</a>
       </nav>
       <nav class="language-switch" aria-label="Language">
@@ -42,7 +43,7 @@
     <dl class="shell stats" aria-label="Profile contents">
       <div><dt>Unique item IDs</dt><dd>20,747</dd></div>
       <div><dt>Auctioning and Crafting operations</dt><dd>5</dd></div>
-      <div><dt>Data as of</dt><dd><time datetime="2026-12-10">Dec 10, 2026</time></dd></div>
+      <div><dt>Item data as of</dt><dd><time datetime="2026-12-10">Dec 10, 2026</time></dd></div>
     </dl>
 
     <section id="downloads" class="shell section" aria-labelledby="profile-title" data-copy-success="Import string copied." data-copy-error="Download the TXT file and copy the string from there.">
@@ -190,6 +191,57 @@
             <li>Assign <strong>Forever Crafting - Consumables and Materials</strong> to <strong>WoW Forever - Crafting Materials</strong> and <strong>WoW Forever - Other Items → Consumables</strong>.</li>
           </ol>
         </details>
+      </div>
+    </section>
+
+    <section id="changelog" class="shell section guide history" aria-labelledby="changelog-title">
+      <div>
+        <p class="eyebrow">WoW Forever TSM</p>
+        <h2 id="changelog-title">Changelog</h2>
+        <p>See what changed in the groups, operations, and downloads with each release.</p>
+        <p><a class="text-link" href="https://github.com/exec85/wow-forever-tsm/blob/main/CHANGELOG.md#english">View the changelog on GitHub</a></p>
+      </div>
+      <div class="releases">
+        <!-- releases:start -->
+        <details id="release-2026-12-15" open>
+          <summary>
+            <time datetime="2026-12-15">December 15, 2026</time>
+            <span>Find BoEs by suffix and required level</span>
+          </summary>
+          <ul>
+            <li>BoE groups now follow armor class or item type, suffix, and required character level. In <code>Shopping</code>, enter <code>of the Eagle 10-20</code> in <code>Search Groups</code> for levels 10 through 20. Use <code>Cloth - of the Eagle 10-20</code> for cloth only.</li>
+            <li>Of the 4,394 base BoE items, 1,623 can roll a random suffix. The groups cover 50,012 variants across 49 suffixes. Items without a known suffix appear under <code>No known suffix</code>.</li>
+            <li>The full import still covers 20,747 unique item IDs. TSM counts 70,759 entries including variants. The three Auctioning and two Crafting operations are unchanged.</li>
+            <li>To keep your current settings intact, try the full import in a fresh TSM profile.</li>
+          </ul>
+          <p><a class="text-link" href="#boe">Find BoEs at the Auction House</a></p>
+        </details>
+        <details id="release-2026-12-11">
+          <summary>
+            <time datetime="2026-12-11">December 11, 2026</time>
+            <span>Lower minimum prices and two Crafting operations</span>
+          </summary>
+          <ul>
+            <li>All three Auctioning operations use <code>DBMarket</code> for your local market, with <code>DBMinBuyout</code> as a fallback. Minimums dropped from 80% to 35% of the reference price for materials and other items, and from 70% to 45% for BoEs. The floor is now 110% of the vendor sell price or 1 copper, whichever is higher.</li>
+            <li>When a cheaper auction falls below the minimum, <code>Post Scan</code> suggests your minimum price. All three operations use <code>Post at Minimum Price</code>.</li>
+            <li>Two Crafting operations support <code>Restock Groups</code>. Target stock is one for gear and ten for consumables and materials.</li>
+            <li>The group name <code>WoW Forever - Bind on Equip</code> will stay the same in future releases.</li>
+          </ul>
+          <p><a class="text-link" href="#auctioning">View Auctioning settings</a> · <a class="text-link" href="#crafting">Set up Crafting</a></p>
+        </details>
+        <details id="release-2026-12-10">
+          <summary>
+            <time datetime="2026-12-10">December 10, 2026</time>
+            <span>398 more item IDs and copy buttons</span>
+          </summary>
+          <ul>
+            <li>The profile gained 398 item IDs compared with the December 5 data. Of these, 395 records became readable for the first time and three more items were confirmed.</li>
+            <li><code>Bind on Equip</code> gained <code>Ancient Verdict</code> and <code>Dream's Divide</code>. Another 396 IDs went into <code>Other Items</code>. <code>Crafting Materials</code> stayed at 576 IDs.</li>
+            <li>You can copy the full import or any of the three individual groups on both language pages.</li>
+          </ul>
+          <p><a class="text-link" href="../downloads/Changes-2026-12-10.txt">View the December 10 item list</a></p>
+        </details>
+        <!-- releases:end -->
       </div>
     </section>
 

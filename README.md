@@ -1,6 +1,6 @@
 # WoW Forever TSM Profile
 
-[Deutsch](#deutsch) · [English](#english)
+[Deutsch](#deutsch) · [English](#english) · [Änderungsverlauf](CHANGELOG.md#deutsch) · [Changelog](CHANGELOG.md#english)
 
 ## Deutsch
 

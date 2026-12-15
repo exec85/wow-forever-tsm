@@ -1,0 +1,59 @@
+# WoW Forever TSM · Changelog
+
+[Deutsch](#deutsch) · [English](#english)
+
+## Deutsch
+
+### 2026-12-15 · BoEs nach Zusatz und Level suchen
+
+- Die BoE-Gruppen sind jetzt nach Rüstungsklasse oder Gegenstandstyp, Namenszusatz und benötigtem Charakterlevel sortiert. Suche unter `Shopping` in `Search Groups` nach `of the Eagle 10-20` für Level 10 bis einschließlich 20. Mit `Cloth - of the Eagle 10-20` findest du nur Stoff.
+- 1.623 der 4.394 BoE-Basisitems können zufällige Zusätze erhalten. Die Gruppen enthalten 50.012 Varianten mit 49 verschiedenen Zusätzen. Items ohne bekannten Zusatz findest du unter `No known suffix`.
+- Der Vollimport umfasst weiterhin 20.747 verschiedene Item-IDs. Mit den Varianten zählt TSM 70.759 Einträge. Die drei Verkaufs- und zwei Crafting-Operationen bleiben unverändert.
+- Wenn du bereits ein Profil nutzt, kannst du den Vollimport in einem frischen TSM-Profil ausprobieren. So bleiben deine persönlichen Einstellungen im bisherigen Profil erhalten.
+
+[BoEs im Auktionshaus suchen](https://exec85.github.io/wow-forever-tsm/#boe)
+
+### 2026-12-11 · Niedrigere Mindestpreise und zwei Crafting-Operationen
+
+- Die drei Verkaufsregeln verwenden `DBMarket` für den eigenen Markt und ersatzweise `DBMinBuyout`. Der Mindestpreis sank für Materialien und sonstige Items von 80 % auf 35 % des Referenzpreises, für BoEs von 70 % auf 45 %. Die Untergrenze beträgt jetzt 110 % des Händlerverkaufswerts und mindestens 1 Kupfer.
+- Liegt ein Angebot darunter, schlägt TSM beim `Post Scan` den Mindestpreis vor. Alle drei Regeln verwenden `Post at Minimum Price`.
+- Zwei Crafting-Operationen unterstützen `Restock Groups`. Der Zielbestand beträgt ein Stück bei Ausrüstung und zehn Stück bei Verbrauchsgegenständen und Materialien.
+- Der Gruppenname `WoW Forever - Bind on Equip` bleibt bei künftigen Änderungen erhalten.
+
+[Verkaufsregeln ansehen](https://exec85.github.io/wow-forever-tsm/#auctioning) · [Crafting einrichten](https://exec85.github.io/wow-forever-tsm/#crafting)
+
+### 2026-12-10 · 398 zusätzliche Item-IDs und direkte Kopierbuttons
+
+- Gegenüber dem Datenstand vom 5. Dezember kamen 398 Item-IDs hinzu. 395 Datensätze waren erstmals lesbar, drei weitere Items konnten bestätigt werden.
+- `Bind on Equip` erhielt `Ancient Verdict` und `Dream's Divide`. 396 weitere IDs kamen zu `Other Items`. `Crafting Materials` blieb bei 576 IDs.
+- Auf der deutschen und englischen Seite kannst du den Vollimport und die drei einzelnen Gruppen direkt kopieren.
+
+[Item-Liste vom 10. Dezember ansehen](https://exec85.github.io/wow-forever-tsm/downloads/Aenderungen-2026-12-10.txt)
+
+## English
+
+### 2026-12-15 · Find BoEs by suffix and required level
+
+- BoE groups now follow armor class or item type, suffix, and required character level. In `Shopping`, enter `of the Eagle 10-20` in `Search Groups` for levels 10 through 20. Use `Cloth - of the Eagle 10-20` for cloth only.
+- Of the 4,394 base BoE items, 1,623 can roll a random suffix. The groups cover 50,012 variants across 49 suffixes. Items without a known suffix appear under `No known suffix`.
+- The full import still covers 20,747 unique item IDs. TSM counts 70,759 entries including variants. The three Auctioning and two Crafting operations are unchanged.
+- To keep your current settings intact, try the full import in a fresh TSM profile.
+
+[Find BoEs at the Auction House](https://exec85.github.io/wow-forever-tsm/en/#boe)
+
+### 2026-12-11 · Lower minimum prices and two Crafting operations
+
+- All three Auctioning operations use `DBMarket` for your local market, with `DBMinBuyout` as a fallback. Minimums dropped from 80% to 35% of the reference price for materials and other items, and from 70% to 45% for BoEs. The floor is now 110% of the vendor sell price or 1 copper, whichever is higher.
+- When a cheaper auction falls below the minimum, `Post Scan` suggests your minimum price. All three operations use `Post at Minimum Price`.
+- Two Crafting operations support `Restock Groups`. Target stock is one for gear and ten for consumables and materials.
+- The group name `WoW Forever - Bind on Equip` will stay the same in future releases.
+
+[View Auctioning settings](https://exec85.github.io/wow-forever-tsm/en/#auctioning) · [Set up Crafting](https://exec85.github.io/wow-forever-tsm/en/#crafting)
+
+### 2026-12-10 · 398 more item IDs and copy buttons
+
+- The profile gained 398 item IDs compared with the December 5 data. Of these, 395 records became readable for the first time and three more items were confirmed.
+- `Bind on Equip` gained `Ancient Verdict` and `Dream's Divide`. Another 396 IDs went into `Other Items`. `Crafting Materials` stayed at 576 IDs.
+- You can copy the full import or any of the three individual groups on both language pages.
+
+[View the December 10 item list](https://exec85.github.io/wow-forever-tsm/downloads/Changes-2026-12-10.txt)

@@ -17,6 +17,7 @@
       <nav class="section-nav" aria-label="Hauptnavigation">
         <a href="#profil">Downloads</a>
         <a href="#einrichtung">Einrichtung</a>
+        <a href="#changelog">Änderungen</a>
         <a href="#unterstuetzen">Unterstützen</a>
       </nav>
       <nav class="language-switch" aria-label="Sprache">
@@ -42,7 +43,7 @@
     <dl class="shell stats" aria-label="Profilumfang">
       <div><dt>Verschiedene Item-IDs</dt><dd>20.747</dd></div>
       <div><dt>Verkaufs- und Crafting-Operationen</dt><dd>5</dd></div>
-      <div><dt>Datenstand</dt><dd><time datetime="2026-12-10">10. Dez. 2026</time></dd></div>
+      <div><dt>Stand der Item-Daten</dt><dd><time datetime="2026-12-10">10. Dez. 2026</time></dd></div>
     </dl>
 
     <section id="profil" class="shell section" aria-labelledby="profile-title" data-copy-success="Import-String kopiert." data-copy-error="Bitte lade die TXT-Datei herunter und kopiere den Inhalt daraus.">
@@ -190,6 +191,57 @@
             <li>Weise <strong>Forever Crafting - Consumables and Materials</strong> an <strong>WoW Forever - Crafting Materials</strong> und <strong>WoW Forever - Other Items → Consumables</strong> zu.</li>
           </ol>
         </details>
+      </div>
+    </section>
+
+    <section id="changelog" class="shell section guide history" aria-labelledby="changelog-title">
+      <div>
+        <p class="eyebrow">WoW Forever TSM</p>
+        <h2 id="changelog-title">Änderungs&shy;verlauf</h2>
+        <p>Hier siehst du, was sich an den Gruppen, den Operationen und den Downloads geändert hat.</p>
+        <p><a class="text-link" href="https://github.com/exec85/wow-forever-tsm/blob/main/CHANGELOG.md#deutsch">Verlauf auf GitHub ansehen</a></p>
+      </div>
+      <div class="releases">
+        <!-- releases:start -->
+        <details id="release-2026-12-15" open>
+          <summary>
+            <time datetime="2026-12-15">15. Dezember 2026</time>
+            <span>BoEs nach Zusatz und Level suchen</span>
+          </summary>
+          <ul>
+            <li>Die BoE-Gruppen sind jetzt nach Rüstungsklasse oder Gegenstandstyp, Namenszusatz und benötigtem Charakterlevel sortiert. Suche unter <code>Shopping</code> in <code>Search Groups</code> nach <code>of the Eagle 10-20</code> für Level 10 bis einschließlich 20. Mit <code>Cloth - of the Eagle 10-20</code> findest du nur Stoff.</li>
+            <li>1.623 der 4.394 BoE-Basisitems können zufällige Zusätze erhalten. Die Gruppen enthalten 50.012 Varianten mit 49 verschiedenen Zusätzen. Items ohne bekannten Zusatz findest du unter <code>No known suffix</code>.</li>
+            <li>Der Vollimport umfasst weiterhin 20.747 verschiedene Item-IDs. Mit den Varianten zählt TSM 70.759 Einträge. Die drei Verkaufs- und zwei Crafting-Operationen bleiben unverändert.</li>
+            <li>Wenn du bereits ein Profil nutzt, kannst du den Vollimport in einem frischen TSM-Profil ausprobieren. So bleiben deine persönlichen Einstellungen im bisherigen Profil erhalten.</li>
+          </ul>
+          <p><a class="text-link" href="#boe">BoEs im Auktionshaus suchen</a></p>
+        </details>
+        <details id="release-2026-12-11">
+          <summary>
+            <time datetime="2026-12-11">11. Dezember 2026</time>
+            <span>Niedrigere Mindestpreise und zwei Crafting-Operationen</span>
+          </summary>
+          <ul>
+            <li>Die drei Verkaufsregeln verwenden <code>DBMarket</code> für den eigenen Markt und ersatzweise <code>DBMinBuyout</code>. Der Mindestpreis sank für Materialien und sonstige Items von 80 % auf 35 % des Referenzpreises, für BoEs von 70 % auf 45 %. Die Untergrenze beträgt jetzt 110 % des Händlerverkaufswerts und mindestens 1 Kupfer.</li>
+            <li>Liegt ein Angebot darunter, schlägt TSM beim <code>Post Scan</code> den Mindestpreis vor. Alle drei Regeln verwenden <code>Post at Minimum Price</code>.</li>
+            <li>Zwei Crafting-Operationen unterstützen <code>Restock Groups</code>. Der Zielbestand beträgt ein Stück bei Ausrüstung und zehn Stück bei Verbrauchsgegenständen und Materialien.</li>
+            <li>Der Gruppenname <code>WoW Forever - Bind on Equip</code> bleibt bei künftigen Änderungen erhalten.</li>
+          </ul>
+          <p><a class="text-link" href="#auctioning">Verkaufsregeln ansehen</a> · <a class="text-link" href="#crafting">Crafting einrichten</a></p>
+        </details>
+        <details id="release-2026-12-10">
+          <summary>
+            <time datetime="2026-12-10">10. Dezember 2026</time>
+            <span>398 zusätzliche Item-IDs und direkte Kopierbuttons</span>
+          </summary>
+          <ul>
+            <li>Gegenüber dem Datenstand vom 5. Dezember kamen 398 Item-IDs hinzu. 395 Datensätze waren erstmals lesbar, drei weitere Items konnten bestätigt werden.</li>
+            <li><code>Bind on Equip</code> erhielt <code>Ancient Verdict</code> und <code>Dream's Divide</code>. 396 weitere IDs kamen zu <code>Other Items</code>. <code>Crafting Materials</code> blieb bei 576 IDs.</li>
+            <li>Auf der deutschen und englischen Seite kannst du den Vollimport und die drei einzelnen Gruppen direkt kopieren.</li>
+          </ul>
+          <p><a class="text-link" href="./downloads/Aenderungen-2026-12-10.txt">Item-Liste vom 10. Dezember ansehen</a></p>
+        </details>
+        <!-- releases:end -->
       </div>
     </section>
 
