@@ -12,6 +12,12 @@ Das kostenlose TSM-Profil für WoW Forever enthält 20.747 Item-IDs in drei Grup
 
 Unter **WoW Forever** findest du **Crafting Materials**, **Bind on Equip** und **Other Items** mit zugewiesenen Operationen. Die [Kurzanleitung](downloads/TSM-Kurzanleitung.txt) erklärt auch, wie du die einzelnen Dateien verwendest.
 
+### BoEs im Auktionshaus suchen
+
+Öffne **Shopping** und wähle zuerst alle Gruppen ab. Gib in **Search Groups** den Text `of the Eagle 10-20` ein. Mit `Cloth - of the Eagle 10-20` findest du nur Stoff. Wähle die passenden Gruppen aus und klicke **Run Shopping Scan**. Das Level ist das benötigte Charakterlevel. [BoE-Anleitung](https://exec85.github.io/wow-forever-tsm/#boe)
+
+Der Vollimport enthält 20.747 Basis-IDs und 50.012 konkrete BoE-Varianten mit 49 verschiedenen Zusätzen. TSM zählt 70.759 Einträge.
+
 ## English
 
 The free WoW Forever TSM profile contains 20,747 item IDs in three groups, three Auctioning operations, and two Crafting operations.
@@ -21,3 +27,9 @@ The free WoW Forever TSM profile contains 20,747 item IDs in three groups, three
 3. Open **Groups → Import group** and paste the string into **Import String**. Leave **Include operations?** enabled and click **Import**.
 
 Under **WoW Forever**, you will find **Crafting Materials**, **Bind on Equip**, and **Other Items** with their operations assigned. The [quick-start guide](downloads/TSM-Quick-Start.txt) also explains how to use the individual files.
+
+### Find BoEs at the Auction House
+
+Open **Shopping** and deselect all groups first. Enter `of the Eagle 10-20` in **Search Groups**. Use `Cloth - of the Eagle 10-20` for cloth only. Select the matching groups and click **Run Shopping Scan**. The brackets use the required character level. [BoE guide](https://exec85.github.io/wow-forever-tsm/en/#boe)
+
+The full import contains 20,747 base IDs and 50,012 specific BoE variants across 49 suffixes. TSM counts 70,759 entries.

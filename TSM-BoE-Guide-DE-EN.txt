@@ -1,51 +1,97 @@
-WoW Forever | Structured Bind on Equip group
+WoW Forever | Bind on Equip | TSM 4.15.13
 
 DEUTSCH
 
-Die Gruppe WoW Forever - Bind on Equip umfasst sieben Hauptkategorien. Dazu zählen
-Accessories, Armor, Bags, Cosmetics, Fishing Poles, Relics und Weapons. Armor ist etwa
-in Cloth, Leather, Mail und Plate unterteilt und dort nach Slot sortiert. Weapons
-ist nach Waffentyp gegliedert, etwa Daggers und Two-Handed Maces.
+Öffne /tsm > Groups > Import group und füge den kompletten String in Import String
+ein. Wähle eine der beiden Möglichkeiten.
 
-Vollimport
+• Für ein frisches Profil verwende 00-WoW-Forever-TSM-Komplett.txt. Lass in
+  Import Summary die Option Include operations? aktiviert und klicke Import.
+  Die BoE-Untergruppen erben Forever BoE - Sell und Forever Crafting - Gear.
+• Für die einzelne Gruppe verwende 02-Bind-on-Equip.txt. Falls du die Materialien
+  ebenfalls importierst, beginne mit 01 und lass bei 02 die Option
+  Move 27 already grouped items? deaktiviert. Für Verkaufsoperationen importiere
+  03 mit Include operations? und weise Forever BoE - Sell der BoE-Gruppe unter
+  Operations > Auctioning Operations > Override Parent Operations zu.
+  Entferne dort bei Bedarf #Default und nutze Add More Operations.
 
-Öffne /tsm und wähle Groups > Import group. Kopiere den gesamten Inhalt von
-00-WoW-Forever-TSM-Komplett.txt in Import String. Lass bei Import Summary
-Include operations? aktiviert und klicke Import. Die BoE-Untergruppen erben
-ihre Verkaufsoperation von WoW Forever > WoW Forever - Bind on Equip.
+Gezielt suchen
 
-Einzelne BoE-Gruppe importieren
+1. Öffne Shopping im Auktionshaus. Leere Search Groups und hebe über
+   Select / Deselect All Groups die Auswahl auf. Sonst können andere Gruppen
+   ausgewählt bleiben, auch wenn sie in der Suche ausgeblendet sind.
+2. Gib in Search Groups einen der folgenden Suchtexte ohne Anführungszeichen ein.
+   of the Eagle 10-20              Alle 16 passenden Gruppen
+   Cloth - of the Eagle 10-20      Nur Stoff
+   Leather - of the Monkey 10-20   Nur Leder
+   Mail - of the Bear 21-30        Nur Kette
+   Plate - of the Bear 41-50       Nur Platte
+3. Wähle die gewünschten Treffer aus. Für alle angezeigten Treffer kannst du
+   Select / Deselect All Groups verwenden. Klicke dann Run Shopping Scan.
 
-1. Importiere 02-Bind-on-Equip.txt über Groups > Import group. Wenn du auch
-   Crafting Materials verwenden möchtest, importiere die Materialien zuerst
-   und lass beim BoE-Import Move 27 already grouped items? deaktiviert.
-2. Importiere 03-TSM-Verkaufsoperationen.txt ebenfalls über Groups > Import group
-   und lass Include operations? aktiviert.
-3. Wähle WoW Forever - Bind on Equip. Aktiviere unter Operations > Auctioning
-   Operations die Option Override Parent Operations. Entferne bei Bedarf #Default
-   und weise über Add More Operations die Regel Forever BoE - Sell zu.
+Im Vollimport findest du den Beispielpfad unter
+WoW Forever > WoW Forever - Bind on Equip > Armor > Cloth > of the Eagle
+> Cloth - of the Eagle 10-20
+
+Es zählt das benötigte Charakterlevel. Die Bereiche umfassen 01–04, 05–09, 10–20,
+21–30, 31–40, 41–50, 51–59 und 60. No level requirement umfasst Items ohne
+Levelvoraussetzung. Es gibt nur Gruppen mit passenden Einträgen.
+Weapons und Accessories beginnen mit dem Typ. No known suffix enthält Items ohne
+bekannten Zufallszusatz. All variants enthält Basis-IDs, die bei der Suche auch
+andere Zusätze einschließen. Lass diesen Block für gezielte Suchen abgewählt.
+
+Die 4.394 Basis-IDs der Einzelgruppe umfassen 1.623 Items mit Zufallszusätzen.
+Zusammen mit 50.012 Varianten aus 49 Zusätzen zählt TSM 54.406 Einträge.
+Im Vollimport bleiben 27 Basis-IDs bei Crafting Materials. Alle drei Gruppen
+zusammen enthalten 20.747 Basis-IDs und 50.012 Varianten, also 70.759 Einträge.
+Im frischen Profil gilt für Shopping die TSM-Operation #Default. Eine eigene
+Shopping-Operation kannst du der gewünschten Untergruppe zuweisen. Ein Scan
+zeigt nur verfügbare Angebote, die zu den gewählten Einstellungen passen.
 
 ENGLISH
 
-The WoW Forever - Bind on Equip group contains seven main categories. They are
-Accessories, Armor, Bags, Cosmetics, Fishing Poles, Relics, and Weapons. Armor
-includes Cloth, Leather, Mail, and Plate, each sorted by slot. Weapons are grouped
-by type, such as Daggers and Two-Handed Maces.
+Open /tsm > Groups > Import group and paste the entire string into Import String.
+Choose one of the following options.
 
-Full import
+• For a fresh profile use 00-WoW-Forever-TSM-Komplett.txt. Leave Include operations?
+  enabled in Import Summary and click Import. The BoE subgroups inherit
+  Forever BoE - Sell and Forever Crafting - Gear.
+• For the standalone group use 02-Bind-on-Equip.txt. If you also want the
+  materials, import 01 first and leave Move 27 already grouped items? unchecked
+  when importing 02. For Auctioning operations import 03 with Include operations?
+  enabled. Assign Forever BoE - Sell to the BoE group under Operations >
+  Auctioning Operations > Override Parent Operations. Remove #Default there
+  if needed and use Add More Operations.
 
-Open /tsm and choose Groups > Import group. Paste the entire contents of
-00-WoW-Forever-TSM-Komplett.txt into Import String. Leave Include operations?
-enabled in Import Summary and click Import. The BoE subgroups inherit their
-Auctioning operation from WoW Forever > WoW Forever - Bind on Equip.
+Find a specific suffix
 
-Import just the BoE group
+1. Open Shopping at the Auction House. Clear Search Groups and use
+   Select / Deselect All Groups to clear the selection. Otherwise, hidden
+   groups can stay selected while you search.
+2. Enter one of these examples in Search Groups without quotation marks.
+   of the Eagle 10-20              All 16 matching groups
+   Cloth - of the Eagle 10-20      Cloth only
+   Leather - of the Monkey 10-20   Leather only
+   Mail - of the Bear 21-30        Mail only
+   Plate - of the Bear 41-50       Plate only
+3. Select the matching groups you want. To select all visible matches, use
+   Select / Deselect All Groups. Click Run Shopping Scan.
 
-1. Import 02-Bind-on-Equip.txt through Groups > Import group. If you also want
-   Crafting Materials, import the materials first and leave
-   Move 27 already grouped items? unchecked when importing the BoE group.
-2. Import 03-TSM-Verkaufsoperationen.txt through Groups > Import group
-   and leave Include operations? enabled.
-3. Select WoW Forever - Bind on Equip. Under Operations > Auctioning Operations,
-   enable Override Parent Operations. Remove #Default if needed, then use
-   Add More Operations to assign Forever BoE - Sell.
+In the full import the example group is under
+WoW Forever > WoW Forever - Bind on Equip > Armor > Cloth > of the Eagle
+> Cloth - of the Eagle 10-20
+
+The groups use the character level required to equip the item. Inclusive ranges
+are 01–04, 05–09, 10–20, 21–30, 31–40, 41–50, 51–59 and 60. Items without a
+required level appear under No level requirement. Only populated groups appear.
+Weapons and Accessories start with the item type. No known suffix holds items
+without a known random suffix. All variants holds base IDs that can match multiple
+suffixes in a scan. Leave it unchecked when looking for a single suffix.
+
+Of the standalone group's 4,394 base IDs, 1,623 can roll a random suffix.
+Adding 50,012 variants across 49 suffixes gives 54,406 entries. The full import
+keeps 27 shared base IDs in Crafting Materials. Across all three groups, TSM counts
+20,747 base IDs and 50,012 variants for a total of 70,759 entries.
+Fresh profiles inherit the #Default Shopping operation. You can assign a custom
+Shopping operation to a subgroup. Results depend on available auctions and
+your operation settings.

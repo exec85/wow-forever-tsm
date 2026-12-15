@@ -50,7 +50,7 @@
       <div class="feature" id="vollimport" data-copy-import>
         <div>
           <h3>Ein Import für ein frisches Profil</h3>
-          <p>Alle drei Gruppen mit zugewiesenen Verkaufs- und Crafting-Operationen in einem String.</p>
+          <p>Alle drei Gruppen mit Verkaufs- und Crafting-Operationen in einem String. TSM zählt die BoE-Varianten einzeln und zeigt 70.759 Einträge an.</p>
           <output class="copy-status" id="copy-status" role="status"></output>
         </div>
         <div class="actions">
@@ -73,7 +73,7 @@
         <article class="card" data-copy-import>
           <p class="index-label">4.394 Item-IDs</p>
           <h3>Bind on Equip</h3>
-          <p>Waffen nach Waffentyp, Rüstung nach Material und Slot. Dazu Accessoires, Taschen, Relikte, Kosmetik und Angelruten.</p>
+          <p>50.012 Varianten nach Typ, Zusatz und benötigtem Level. <a class="text-link" href="#boe">So findest du „of the Eagle“ für Level 10–20.</a></p>
           <div class="actions">
             <button class="button secondary" type="button" aria-label="String kopieren für Bind on Equip" hidden>String kopieren</button>
             <a class="text-link" href="./downloads/02-Bind-on-Equip.txt" aria-label="Bind on Equip als TXT herunterladen" download>TXT herunterladen</a>
@@ -103,7 +103,7 @@
     <div class="guide-background">
       <section id="einrichtung" class="shell section guide" aria-labelledby="guide-title">
         <div>
-          <p class="eyebrow">TSM&nbsp;4.15.12</p>
+          <p class="eyebrow">TSM&nbsp;4.15.13</p>
           <h2 id="guide-title">Im Spiel einrichten</h2>
           <p>Die Bezeichnungen entsprechen der englischen TSM-Oberfläche.</p>
         </div>
@@ -130,6 +130,28 @@
         </div>
       </section>
     </div>
+
+    <section id="boe" class="shell section guide" aria-labelledby="boe-title">
+      <div>
+        <p class="eyebrow">Bind on Equip</p>
+        <h2 id="boe-title">BoEs gezielt suchen</h2>
+        <p>Die Gruppen richten sich nach dem Charakterlevel, ab dem du das Item anlegen kannst. Beide Grenzen zählen mit.</p>
+        <a class="text-link" href="./downloads/TSM-BoE-Guide-DE-EN.txt" download>BoE-Anleitung als TXT</a>
+      </div>
+      <div>
+        <ol class="steps">
+          <li>Öffne im Auktionshaus <strong>Shopping</strong>. Leere das Feld <strong>Search Groups</strong> und wähle über <strong>Select / Deselect All Groups</strong> zuerst alle Gruppen ab.</li>
+          <li>Gib in <strong>Search Groups</strong> den Text <code>of the Eagle 10-20</code> ein. Für Stoff allein suchst du nach <code>Cloth - of the Eagle 10-20</code>.</li>
+          <li>Wähle die gewünschten Treffer aus und klicke auf <strong>Run Shopping Scan</strong>. Der Suchtext allein ändert die Auswahl nicht.</li>
+        </ol>
+        <details>
+          <summary>Wie sind die Gruppen aufgebaut?</summary>
+          <p>Unter <strong>Armor</strong> findest du <strong>Cloth</strong>, <strong>Leather</strong>, <strong>Mail</strong> und <strong>Plate</strong> sowie <strong>Cloaks</strong> und <strong>Shields</strong>. Wähle einen Zusatz wie <strong>of the Bear</strong> oder <strong>of the Monkey</strong> und dann den Levelbereich. Waffen und Accessoires sind zuerst nach Typ sortiert.</p>
+          <p><strong>No known suffix</strong> enthält Items ohne bekannten Zufallszusatz. <strong>All variants</strong> enthält die Basis-IDs mit möglichen Zusätzen. Lass diese Gruppe bei einer gezielten Suche abgewählt.</p>
+          <p>Die Gruppen erben im frischen Profil die Shopping-Operation <strong>#Default</strong>. Das Profil gibt keine eigene Kaufgrenze vor. Welche Angebote du siehst, hängt vom Auktionshaus und deiner Operation ab.</p>
+        </details>
+      </div>
+    </section>
 
     <section id="auctioning" class="shell section guide" aria-labelledby="auctioning-title">
       <div>
