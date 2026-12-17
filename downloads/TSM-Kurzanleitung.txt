@@ -7,8 +7,8 @@ Vollimport
 2. Unter Groups oben links auf Import group klicken. Die TXT-Datei
    00-WoW-Forever-TSM-Komplett.txt öffnen und den gesamten Inhalt in Import String einfügen.
 3. Import Summary öffnen, Include operations? aktiviert lassen und Import klicken.
-   Unter WoW Forever findest du die drei Gruppen mit zugewiesenen Verkaufs- und
-   Crafting-Operationen.
+   Unter WoW Forever findest du die drei Gruppen mit drei Verkaufsoperationen,
+   zwei Crafting-Operationen und einer Sniper-Operation.
 
 BoEs nach Zusatz und Level suchen
 
@@ -25,7 +25,8 @@ Dateien 01, 02 und 04 enthalten die Gruppen. Wenn du alle drei Gruppen einzeln
 importierst, nutze die Reihenfolge 01 > 02 > 04 und lass beim BoE-Import
 Move 27 already grouped items? deaktiviert. So bleiben die 27 gemeinsamen IDs
 in Crafting Materials. Dateien 03 und 05 enthalten die Verkaufsoperationen.
-Datei 06 enthält die Crafting-Operationen. Importiere die gewünschten Regeln über
+Datei 06 enthält die Crafting-Operationen und Datei 08 die Sniper-Operation.
+Importiere die gewünschten Regeln über
 Groups > Import group und lass Include operations? aktiviert.
 
 Wähle die Zielgruppe im Gruppenbaum. Aktiviere im Reiter Operations unter Auctioning
@@ -56,3 +57,25 @@ Crafting-Operationen
 Öffne dein Berufsfenster und wähle über Restock Groups die Gruppen, für die du passende
 Rezepte in die Warteschlange übernehmen möchtest. Als geschätzter Verkaufserlös zählen
 90 % von DBMarket, ersatzweise 90 % von DBMinBuyout.
+
+Buyout Sniper
+
+Im Vollimport ist Forever Sniper - 25% Off für alle drei Gruppen eingerichtet.
+Öffne im Auktionshaus Sniper > Run Buyout Sniper. Bei 100 Gold DBMinBuyout
+siehst du Angebote bis 75 Gold pro Stück. Der Wert stammt aus der letzten
+Preisaufnahme. Prüfe den Markt vor dem Kauf. Ohne gültigen Wert gibt es
+keinen Treffer. Liegt VendorSell über dem Kaufpreis, kannst du das Item
+direkt beim Händler mit Gewinn verkaufen.
+
+Einzelimport und nicht gruppierte Items
+
+1. Für den Einzelimport öffne 08-TSM-Sniper.txt. Importiere den Inhalt über
+   Groups > Import group mit Include operations? aktiviert. Die leere Gruppe
+   Forever Sniper dient nur dem Import. Beim Vollimport entfällt dieser Schritt.
+2. Für alle Items öffne Groups > Base Group > Operations > Sniper Operations.
+   Entferne die bisherige Zuweisung und wähle Add More Operations >
+   Forever Sniper - 25% Off > Add Operation.
+3. Eigene Sniper-Zuweisungen bleiben bestehen. Deaktiviere dort bei Bedarf
+   Override Parent Operations für Sniper, um die Regel zu übernehmen.
+
+Die Formel für Maximum price lautet rounddown(75% dbminbuyout).

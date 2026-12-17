@@ -7,8 +7,8 @@ Full import
 2. In Groups, click Import group above the group tree. Open
    00-WoW-Forever-TSM-Komplett.txt and paste its entire contents into Import String.
 3. Open Import Summary, keep Include operations? selected, and click Import.
-   Your three groups and their assigned Auctioning and Crafting operations appear
-   under WoW Forever.
+   Your three groups and their three Auctioning operations, two Crafting
+   operations, and one Sniper operation appear under WoW Forever.
 
 Find BoEs by suffix and required level
 
@@ -24,6 +24,7 @@ Files 01, 02, and 04 contain the groups. When importing all three separately,
 use the order 01 > 02 > 04 and leave Move 27 already grouped items? unchecked
 when importing BoEs. The shared IDs stay in Crafting Materials. Files 03 and 05
 contain the Auctioning operations. File 06 contains the Crafting operations.
+File 08 contains the Sniper operation.
 Import the operations you want through Groups > Import group and leave
 Include operations? enabled.
 
@@ -54,3 +55,24 @@ Crafting operations
 
 Open a profession window and use Restock Groups to choose groups and queue eligible
 recipes. Estimated proceeds use 90% of DBMarket, with 90% of DBMinBuyout as a fallback.
+
+Buyout Sniper
+
+The full import assigns Forever Sniper - 25% Off to all three groups.
+Select Sniper > Run Buyout Sniper at the Auction House. With a DBMinBuyout
+of 100 gold, you see offers up to 75 gold per item. This is a snapshot.
+Check current prices before buying. Items without a valid price are skipped.
+If VendorSell exceeds the purchase price, selling to a vendor earns a profit.
+
+Separate import and ungrouped items
+
+1. To import Sniper separately, paste the contents of 08-TSM-Sniper.txt under
+   Groups > Import group with Include operations? enabled. The empty group
+   Forever Sniper carries the operation. Skip this step after a full import.
+2. For all items, open Groups > Base Group > Operations > Sniper Operations.
+   Remove the existing assignment and choose Add More Operations >
+   Forever Sniper - 25% Off > Add Operation.
+3. Groups with their own Sniper assignments keep them. Disable Override Parent
+   Operations for Sniper in any group that should inherit the parent rule.
+
+The Maximum price formula is rounddown(75% dbminbuyout).
