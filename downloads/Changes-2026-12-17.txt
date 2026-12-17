@@ -1,0 +1,296 @@
+WoW Forever TSM | Item report for December 17, 2026
+Client 1.60.1.71427 with December 17 hotfix data
+Compared with the December 10, 2026 item snapshot, build 1.60.1.71346
+
+126 additional item IDs
+
+Crafting Materials   +11    587 IDs
+Bind on Equip         +0    4,394 IDs
+Other Items         +115    15,919 IDs
+
+The standalone groups share 27 IDs. The full import keeps these in Crafting
+Materials only. This gives 20,873 distinct base IDs and 50,012 additional
+BoE variants for a total of 70,885 TSM entries.
+
+What changed
+
+• 61 IDs already appeared in the previous Item table. Their names and item
+  details are newly readable in this comparison. The new client table adds
+  63 more IDs. Hotfix data adds two more, Damaged Undermine Supply Crate
+  (293714) and Big Bauble Bag (294110). All 126 were absent from the previous
+  TSM profile.
+• The eleven ingredients are the six special reagents for the Taldramir
+  recipes and the five types of Moonthread for Weave Spool of Moonthread.
+  Look for the six finished ritual vessels in the quest items section.
+  Radiant Power Crystal (266141) is the ingredient. Radiant Power Crystal
+  (268538) is the quest item.
+• Other Items gains 62 pieces of equipment, 44 quest and progression items,
+  six recipes, two collectibles and a bag. Buriza-Do Kyanon has a new
+  Crossbows subgroup under Raid and Endgame Gear > Weapons. These groups
+  describe equipment types.
+• Two existing items, Red Winter Hat (21524) and Green Winter Hat (21525),
+  move from Equipment > Armor > Cloth to Collections > Other Cosmetics.
+  All other existing assignments stay in place. Changes to item stats do
+  not require extra TSM entries.
+• IDs 267248, 267249, 267250 and 267251 lack readable names and full item
+  data in this comparison and are excluded. The profile includes bound and
+  seasonal items. Inclusion does not guarantee availability or tradability.
+
+Which file should I use?
+
+For the complete layout, type /tsm and create a fresh profile in Settings >
+General Settings > Profiles. Use Groups > Import group to import the full
+string with Include operations? enabled. Your old profile keeps your existing
+groups and personal settings.
+https://exec85.github.io/wow-forever-tsm/downloads/00-WoW-Forever-TSM-Komplett.txt
+
+Only the 126 additions for an existing profile
+https://exec85.github.io/wow-forever-tsm/downloads/Nur-Ergaenzungen-2026-12-17.txt
+
+1. Copy the entire contents of the additions file. Open Groups > Import group,
+   paste into Import String and check Import Summary. This file contains no
+   operations. Leave the option to move existing items unchecked.
+2. Click Import. If WoW Forever already exists, TSM creates a separate tree,
+   usually WoW Forever 1. TSM does not merge the two trees automatically.
+3. To keep using your own operations, open Items > Grouped Items for each
+   populated subgroup in the new tree. Use Select / Deselect All Items and
+   drag a selected row onto the matching group in your existing tree.
+   You can drag the new Crossbows folder as a whole onto
+   Raid and Endgame Gear > Weapons.
+4. The winter hats are already in your profile. Move them separately to
+   Collections > Other Cosmetics if desired. If you used the new full import,
+   skip the additions file and these steps.
+
+Other changes to existing items
+
+Data changed for 680 IDs already in the profile. The latest snapshot no longer
+lists a bind-on-pickup restriction for the following nine recipes. They remain
+under Recipes and Books > Profession Recipes in their respective professions.
+Check the binding in game before listing them.
+
+  249488 Formula: Enchant Bracer - Agility
+  250174 Recipe: Soaring Pamplona
+  250175 Recipe: Bat Hachee
+  250176 Recipe: Savory Turtle Stew
+  250177 Recipe: Flank au Poivre
+  250178 Recipe: Bear Bruscitti
+  250180 Recipe: Swiftstrike Steak
+  250183 Recipe: Prehistoric Pulled Raptor
+  250189 Recipe: Clam Linguine
+
+All 126 additions by target group
+
+WoW Forever - Crafting Materials > Cloth and Thread (6)
+  Hexxed Cloth (266143) [Client]
+  Linen Moonthread (268985) [Client]
+  Mageweave Moonthread (268988) [Client]
+  Runecloth Moonthread (268989) [Client]
+  Silk Moonthread (268987) [Client]
+  Woolen Moonthread (268986) [Client]
+
+WoW Forever - Crafting Materials > Enchanting Materials (1)
+  Scholomance Ritual Candle (266140) [Client]
+
+WoW Forever - Crafting Materials > Engineering Parts (1)
+  Radiant Power Crystal (266141) [Client]
+
+WoW Forever - Crafting Materials > Herbs and Seeds (1)
+  Peculiar Fungus (266138) [Client]
+
+WoW Forever - Crafting Materials > Leather, Hides and Scales (1)
+  Smoldering Hide of the Beast (266142) [Client]
+
+WoW Forever - Crafting Materials > Other Reagents (1)
+  Incendius' Fury (266139) [Client]
+
+WoW Forever - Other Items > Bags and Containers > Regular Bags (1)
+  Big Bauble Bag (294110) [Hotfix]
+
+WoW Forever - Other Items > Collections > Holiday Items (1)
+  Winter Veil Disguise Kit (17712) [Revealed]
+
+WoW Forever - Other Items > Collections > Mounts (1)
+  Gray Druid Moose Mount (280603) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Accessories > Necklaces (4)
+  Hunter's Trophy (278980) [Revealed]
+  King's Covenant (278495) [Revealed]
+  Locket of Forbidden Love (279498) [Revealed]
+  Umbrinoth's Heart (278913) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Accessories > Rings (4)
+  Band of Fallen Ambition (280212) [Revealed]
+  Paradox Band (279499) [Revealed]
+  Signet of Darkhallow (278981) [Revealed]
+  The Uncertain Circle (278945) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Accessories > Trinkets (1)
+  Inverted Stopwatch (278975) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Armor > Cloaks (1)
+  Cloak of Wild Majesty (280205) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Armor > Cloth (8)
+  Bracers of the Unmade King (280208) [Revealed]
+  Circlet of Preserved Moments (278940) [Revealed]
+  Darlissa's Embrace (278964) [Revealed]
+  Deepburn Mantle (278946) [Revealed]
+  Footpads of Final Judgment (278976) [Revealed]
+  Gloves of Distant Self (278971) [Revealed]
+  Legwraps of Gathering Flame (278970) [Revealed]
+  Sayaadstep Sandals (278556) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Armor > Leather (12)
+  Demonhide Harness (278608) [Revealed]
+  Footpads of Secret Trysts (278966) [Revealed]
+  Gloves of Stolen Divinity (280209) [Revealed]
+  Hood of Fractured Halls (278972) [Revealed]
+  Lover's Guile (278965) [Revealed]
+  Mantle of Malignant Ascension (279482) [Revealed]
+  Mooncrusher Handguards (278924) [Revealed]
+  Nightwarden Bindings (278977) [Revealed]
+  Songwood Grasps (278941) [Revealed]
+  Stillwind's Bindings (278502) [Revealed]
+  Talons of the Iron Raven (279503) [Revealed]
+  Thaloruun, Crown of the Wild King (278488) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Armor > Mail (8)
+  Bracers of Elsewhere (278943) [Revealed]
+  Bracers of Unending Watch (278978) [Revealed]
+  Darklash Girdle (278951) [Revealed]
+  Felclaw Gauntlets (278655) [Revealed]
+  Flickerstep Treads (278937) [Revealed]
+  Kilt of Eternal Devotion (278967) [Revealed]
+  Legionmaster's Handgrips (278988) [Revealed]
+  Skullforged Pauldrons (278925) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Armor > Plate (9)
+  Bracers of Borrowed Power (280211) [Revealed]
+  Direclaw Greaves (278459) [Revealed]
+  Doomseer Breastplate (278956) [Revealed]
+  Legplates of Predatory Instinct (278411) [Revealed]
+  Mantle of Desire (278968) [Revealed]
+  Pit Lord Pauldrons (278613) [Revealed]
+  Waistguard of Hidden Splendor (278916) [Revealed]
+  Waistguard of the Inexorable (278944) [Revealed]
+  Warden's Resolve (278979) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Relics > Idols (1)
+  Idol of Primal Attraction (278969) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Weapons > Crossbows (1)
+  Buriza-Do Kyanon (278957) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Weapons > Daggers (2)
+  Astralthorn Dagger (278454) [Revealed]
+  Edge of Obsession (278670) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Weapons > One-Handed Axes (2)
+  Amalgamation Splitter (280207) [Revealed]
+  Riftbite (278665) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Weapons > One-Handed Swords (2)
+  Felbrand (278985) [Revealed]
+  Sonya's Darkened Glaive (269027) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Weapons > Polearms (1)
+  Drazhuul, Harvester of Empires (278678) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Weapons > Staves (4)
+  Bough of the World Tree (266152) [Client]
+  Parallax (278671) [Revealed]
+  Taldramir, the Whispering Wood (266153) [Client]
+  Twisted Bough of the World Tree (266151) [Client]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Weapons > Two-Handed Maces (1)
+  Worldspine Maul (278427) [Revealed]
+
+WoW Forever - Other Items > Equipment > Raid and Endgame Gear > Weapons > Two-Handed Swords (1)
+  Temerabor, Greatsword of Reckoning (278478) [Revealed]
+
+WoW Forever - Other Items > Quests and Progression > Bound Quest Items (31)
+  Bundle of Steppe Lumber (268872) [Client]
+  Collie's Scraps (268927) [Client]
+  Crate of Drums (268874) [Client]
+  Crystal Detonation Device (268928) [Client]
+  Elaren's Ritual Notes (267309) [Client]
+  Feltouched Moonwell Water (267246) [Client]
+  Geenia's Enchanted Sewing Needle (268980) [Client]
+  Grubbub's Grub (268828) [Client]
+  Igthar's Farewell to Forgewright (268299) [Client]
+  Igthar's Mighty Anvil (268313) [Client]
+  Igthar's Plans: Anvil (268269) [Client]
+  Kaylaena's Teleportation Device (268546) [Client]
+  Kaylaena's Teleportation Device (268547) [Client]
+  Kaylaena's Triangulation Device (268525) [Client]
+  Lavaforged Crucible (267247) [Client]
+  Mooncandle Lantern (268517) [Client]
+  Mooncandle Lantern (269615) [Client]
+  Moonlit Lantern (268501) [Client]
+  Moonlit Lantern (268515) [Client]
+  Nordrassil's Hope (271789) [Client]
+  Nordrassil's Hope (271790) [Client]
+  Radiant Power Crystal (268538) [Client]
+  Seed of the World Tree (266217) [Client]
+  Shurome's Empty Flask (267359) [Client]
+  Shurome's Empty Flask (268189) [Client]
+  Shurome's Flask of Corrupt Moonwell Water (267360) [Client]
+  Spool of Moonthread (268984) [Client]
+  Stray Wisp Essence (266437) [Client]
+  The Beast's Hide (268870) [Client]
+  Undying Leaf (266436) [Client]
+  Wisp Rituals and You (267307) [Client]
+
+WoW Forever - Other Items > Quests and Progression > Crafting Orders and Supply Crates (1)
+  Damaged Undermine Supply Crate (293714) [Hotfix]
+
+WoW Forever - Other Items > Quests and Progression > Other Quest Items (6)
+  Blessed Moonwell Water (266144) [Client]
+  Dark Iron Brazier (266145) [Client]
+  Drums of Glory (266149) [Client]
+  Moongazer's Lens (266147) [Client]
+  Shroud of Stars (266150) [Client]
+  Wisplight Lantern (266146) [Client]
+
+WoW Forever - Other Items > Quests and Progression > Quest Starters (6)
+  Letter of Recommendation: Alchemy (268605) [Client]
+  Letter of Recommendation: Blacksmithing (268606) [Client]
+  Letter of Recommendation: Enchanting (268607) [Client]
+  Letter of Recommendation: Engineering (268608) [Client]
+  Letter of Recommendation: Leatherworking (268609) [Client]
+  Letter of Recommendation: Tailoring (268610) [Client]
+
+WoW Forever - Other Items > Recipes and Books > Profession Recipes > Alchemy (1)
+  Recipe: Blessed Moonwell Water (266132) [Client]
+
+WoW Forever - Other Items > Recipes and Books > Profession Recipes > Blacksmithing (1)
+  Plans: Dark Iron Brazier (266133) [Client]
+
+WoW Forever - Other Items > Recipes and Books > Profession Recipes > Enchanting (1)
+  Formula: Wisplight Lantern (266134) [Client]
+
+WoW Forever - Other Items > Recipes and Books > Profession Recipes > Engineering (1)
+  Schematic: Moongazer's Lens (266135) [Client]
+
+WoW Forever - Other Items > Recipes and Books > Profession Recipes > Leatherworking (1)
+  Pattern: Drums of Glory (266136) [Client]
+
+WoW Forever - Other Items > Recipes and Books > Profession Recipes > Tailoring (1)
+  Pattern: Shroud of Stars (266137) [Client]
+
+Sources
+
+WoWSims 1.60.1.71427 (2026-12-17)
+https://github.com/wowsims/gamedata/blob/bbeddf2cf9ceff5e7874c6efb4c486a752be5c99/items/items.txt
+WoWSims 1.60.1.71346 (2026-12-10)
+https://github.com/wowsims/gamedata/blob/0ab7a4b93ff65ce5d7d1e74ad0730e6123e78202/items/items.txt
+Wago DB2
+https://wago.tools/db2/Item?build=1.60.1.71346
+https://wago.tools/db2/Item?build=1.60.1.71427
+https://wago.tools/db2/ItemSparse?build=1.60.1.71427
+https://wago.tools/db2/SpellReagents?build=1.60.1.71427
+https://wago.tools/db2/SpellEffect?build=1.60.1.71427
+Blizzard
+https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-16-2026
+Taldramir
+https://www.zockify.com/forever/taldramir/

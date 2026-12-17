@@ -4,6 +4,15 @@
 
 ## Deutsch
 
+### 2026-12-17 · 126 weitere Items für WoW Forever
+
+- Der Datenstand vom 17. Dezember umfasst 20.873 verschiedene Item-IDs. Mit den 50.012 BoE-Varianten zeigt TSM 70.885 Einträge an. Die BoE-Gruppen und alle fünf Operationen bleiben unverändert.
+- `Crafting Materials` enthält elf weitere Zutaten, darunter `Hexxed Cloth` und fünf Moonthread-Sorten. Zu `Other Items` kommen 115 IDs, darunter sechs Berufsrezepte, `Taldramir, the Whispering Wood` und `Big Bauble Bag`.
+- `Red Winter Hat` und `Green Winter Hat` findest du jetzt unter `Collections → Other Cosmetics`. Das Spiel führt beide als kosmetische Gegenstände.
+- Für die vollständige Sortierung importiere das Profil in ein frisches TSM-Profil. Möchtest du deine eigenen Einstellungen behalten, erklärt der Item-Bericht den separaten Import der 126 Ergänzungen.
+
+[Alle 126 Items und Anleitung für bestehende Profile](https://exec85.github.io/wow-forever-tsm/downloads/Aenderungen-2026-12-17.txt) · [Nur Ergänzungen als separaten Gruppenbaum importieren](https://exec85.github.io/wow-forever-tsm/downloads/Nur-Ergaenzungen-2026-12-17.txt)
+
 ### 2026-12-15 · BoEs nach Zusatz und Level suchen
 
 - Die BoE-Gruppen sind jetzt nach Rüstungsklasse oder Gegenstandstyp, Namenszusatz und benötigtem Charakterlevel sortiert. Suche unter `Shopping` in `Search Groups` nach `of the Eagle 10-20` für Level 10 bis einschließlich 20. Mit `Cloth - of the Eagle 10-20` findest du nur Stoff.
@@ -31,6 +40,15 @@
 [Item-Liste vom 10. Dezember ansehen](https://exec85.github.io/wow-forever-tsm/downloads/Aenderungen-2026-12-10.txt)
 
 ## English
+
+### 2026-12-17 · 126 more items for WoW Forever
+
+- The December 17 snapshot covers 20,873 unique item IDs. TSM shows 70,885 entries including 50,012 BoE variants. The BoE groups and all five operations are unchanged.
+- `Crafting Materials` gains eleven ingredients, including `Hexxed Cloth` and five types of Moonthread. The 115 additions to `Other Items` include six profession recipes, `Taldramir, the Whispering Wood` and `Big Bauble Bag`.
+- Find `Red Winter Hat` and `Green Winter Hat` under `Collections → Other Cosmetics`. The game now classifies both as cosmetic items.
+- For the complete group layout, use the full import in a fresh TSM profile. To keep your own settings, follow the item report’s instructions for importing the 126 additions separately.
+
+[All 126 items and instructions for existing profiles](https://exec85.github.io/wow-forever-tsm/downloads/Changes-2026-12-17.txt) · [Import only the additions as a separate group tree](https://exec85.github.io/wow-forever-tsm/downloads/Nur-Ergaenzungen-2026-12-17.txt)
 
 ### 2026-12-15 · Find BoEs by suffix and required level
 

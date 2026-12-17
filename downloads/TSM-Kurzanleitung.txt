@@ -16,7 +16,7 @@ BoEs nach Zusatz und Level suchen
 Search Groups den Text of the Eagle 10-20 ein. Für Stoff allein verwende
 Cloth - of the Eagle 10-20. Wähle die Treffer aus und klicke Run Shopping Scan.
 Der Bereich gilt für das benötigte Charakterlevel einschließlich 10 und 20.
-TSM zählt 20.747 Basis-IDs und 50.012 BoE-Varianten als 70.759 Einträge.
+TSM zählt 20.873 Basis-IDs und 50.012 BoE-Varianten als 70.885 Einträge.
 Weitere Beispiele findest du in TSM-BoE-Guide-DE-EN.txt.
 
 Einzelne Gruppen und Operationen

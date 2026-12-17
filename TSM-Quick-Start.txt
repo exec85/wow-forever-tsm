@@ -15,8 +15,8 @@ Find BoEs by suffix and required level
 Open Shopping at the Auction House and deselect all groups first. In Search Groups
 enter of the Eagle 10-20. For cloth only, enter Cloth - of the Eagle 10-20.
 Select the matching groups and click Run Shopping Scan. Required character levels
-10 and 20 are both included. TSM counts 20,747 base IDs and 50,012 BoE variants
-as 70,759 entries. See TSM-BoE-Guide-DE-EN.txt for more examples.
+10 and 20 are both included. TSM counts 20,873 base IDs and 50,012 BoE variants
+as 70,885 entries. See TSM-BoE-Guide-DE-EN.txt for more examples.
 
 Individual groups and operations
 

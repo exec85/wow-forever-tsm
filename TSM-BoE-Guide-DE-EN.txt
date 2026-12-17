@@ -43,7 +43,7 @@ andere Zusätze einschließen. Lass diesen Block für gezielte Suchen abgewählt
 Die 4.394 Basis-IDs der Einzelgruppe umfassen 1.623 Items mit Zufallszusätzen.
 Zusammen mit 50.012 Varianten aus 49 Zusätzen zählt TSM 54.406 Einträge.
 Im Vollimport bleiben 27 Basis-IDs bei Crafting Materials. Alle drei Gruppen
-zusammen enthalten 20.747 Basis-IDs und 50.012 Varianten, also 70.759 Einträge.
+zusammen enthalten 20.873 Basis-IDs und 50.012 Varianten, also 70.885 Einträge.
 Im frischen Profil gilt für Shopping die TSM-Operation #Default. Eine eigene
 Shopping-Operation kannst du der gewünschten Untergruppe zuweisen. Ein Scan
 zeigt nur verfügbare Angebote, die zu den gewählten Einstellungen passen.
@@ -91,7 +91,7 @@ suffixes in a scan. Leave it unchecked when looking for a single suffix.
 Of the standalone group's 4,394 base IDs, 1,623 can roll a random suffix.
 Adding 50,012 variants across 49 suffixes gives 54,406 entries. The full import
 keeps 27 shared base IDs in Crafting Materials. Across all three groups, TSM counts
-20,747 base IDs and 50,012 variants for a total of 70,759 entries.
+20,873 base IDs and 50,012 variants for a total of 70,885 entries.
 Fresh profiles inherit the #Default Shopping operation. You can assign a custom
 Shopping operation to a subgroup. Results depend on available auctions and
 your operation settings.
